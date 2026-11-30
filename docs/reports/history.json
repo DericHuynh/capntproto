@@ -11907,6 +11907,29 @@
       "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
       "conclusion": "success",
       "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "fuzz",
+        "note": "Evidence passed.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 45185418836
+        },
+        "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
+        "status": "passed",
+        "tests": null
+      },
+      "date": "2026-11-23T13:35:23Z",
+      "run_id": 45185418836,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/45185418836"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "success",
+      "data": {
         "charts": [
           {
             "name": "fuzz-executions",
@@ -11945,19 +11968,19 @@
                 "bars": [
                   {
                     "label": "AFL++ / capnp_framing",
-                    "value": 819199
+                    "value": 1592159
                   },
                   {
                     "label": "AFL++ / capnp_pointers",
-                    "value": 1897847
+                    "value": 3169814
                   },
                   {
                     "label": "AFL++ / capnp_schema",
-                    "value": 723650
+                    "value": 1521490
                   },
                   {
                     "label": "AFL++ / rpc_lifecycle",
-                    "value": 96983
+                    "value": 153960
                   }
                 ],
                 "title": "AFL++ + RPC IJON"
@@ -11986,7 +12009,7 @@
                   },
                   {
                     "label": "libFuzzer / native_packet",
-                    "value": 5600
+                    "value": 5587
                   },
                   {
                     "label": "libFuzzer / native_stream",
@@ -11994,7 +12017,7 @@
                   },
                   {
                     "label": "libFuzzer / rpc_lifecycle",
-                    "value": 7788
+                    "value": 7858
                   }
                 ],
                 "title": "libFuzzer + ASan"
@@ -12011,11 +12034,11 @@
                   },
                   {
                     "label": "AFL++ / capnp_schema",
-                    "value": 5131
+                    "value": 5344
                   },
                   {
                     "label": "AFL++ / rpc_lifecycle",
-                    "value": 11913
+                    "value": 12315
                   }
                 ],
                 "title": "AFL++ + RPC IJON"
@@ -12106,15 +12129,15 @@
           "attempt": 1,
           "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
           "repository": "DericHuynh/capntproto",
-          "run_id": 45185418836
+          "run_id": 46438000917
         },
         "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
         "status": "passed",
         "tests": null
       },
-      "date": "2026-11-23T13:35:23Z",
-      "run_id": 45185418836,
-      "url": "https://github.com/DericHuynh/capntproto/actions/runs/45185418836"
+      "date": "2026-11-30T14:21:14Z",
+      "run_id": 46438000917,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/46438000917"
     }
   ],
   "models": [

@@ -38,7 +38,7 @@ Counts sum independent bounded configurations&#59; they are not globally distinc
 
 ### Fuzzing: libFuzzer and AFL++
 
-[2026-11-23T13:35:23Z · run 45185418836 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/45185418836) · commit `af2eeeb4818f` · **success**
+[2026-11-30T14:21:14Z · run 46438000917 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/46438000917) · commit `af2eeeb4818f` · **success**
 
 ![Fuzzing executions by engine](docs/reports/fuzz-executions.svg)
 
