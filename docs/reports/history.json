@@ -8934,6 +8934,29 @@
       "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
       "conclusion": "success",
       "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "coverage",
+        "note": "Evidence passed.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 45181533606
+        },
+        "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
+        "status": "passed",
+        "tests": null
+      },
+      "date": "2026-11-23T13:11:57Z",
+      "run_id": 45181533606,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/45181533606"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "success",
+      "data": {
         "charts": [
           {
             "coverage": true,
@@ -9066,7 +9089,7 @@
                       178
                     ],
                     "label": "tests and verification / current",
-                    "value": 79.87633208900753
+                    "value": 79.87841755125024
                   },
                   {
                     "color": [
@@ -9188,7 +9211,7 @@
                       178
                     ],
                     "label": "runtime / current",
-                    "value": 84.99723722439086
+                    "value": 84.99545478851398
                   },
                   {
                     "color": [
@@ -9242,7 +9265,7 @@
                       178
                     ],
                     "label": "tests and verification / current",
-                    "value": 78.77727253166555
+                    "value": 78.77870698435012
                   },
                   {
                     "color": [
@@ -9594,7 +9617,7 @@
                       178
                     ],
                     "label": "tests and verification / current",
-                    "value": 58.15337152930807
+                    "value": 58.17540766857647
                   },
                   {
                     "color": [
@@ -9647,15 +9670,15 @@
           "attempt": 1,
           "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
           "repository": "DericHuynh/capntproto",
-          "run_id": 45181533606
+          "run_id": 46433822370
         },
         "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
         "status": "passed",
         "tests": null
       },
-      "date": "2026-11-23T13:11:57Z",
-      "run_id": 45181533606,
-      "url": "https://github.com/DericHuynh/capntproto/actions/runs/45181533606"
+      "date": "2026-11-30T13:58:11Z",
+      "run_id": 46433822370,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/46433822370"
     }
   ],
   "format": 1,

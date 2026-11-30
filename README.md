@@ -56,7 +56,7 @@ AFL++ guides the RPC lifecycle oracle with IJON state and progress annotations. 
 
 ### LLVM coverage
 
-Latest coverage run: [2026-11-23T13:11:57Z · run 45181533606 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/45181533606) · commit `af2eeeb4818f` · **success**
+Latest coverage run: [2026-11-30T13:58:11Z · run 46433822370 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/46433822370) · commit `af2eeeb4818f` · **success**
 
 ![LLVM lines&#58; current versus reviewed baseline](docs/reports/coverage-lines.svg)
 
