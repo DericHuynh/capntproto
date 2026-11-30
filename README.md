@@ -14,13 +14,9 @@ Generated automatically from CI evidence. Each lane keeps its own measured commi
 
 ### Cargo tests
 
-Latest Cargo run: [2026-11-23T12:47:19Z · run 45177608862 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/45177608862) · commit `af2eeeb4818f` · **failure**
+Latest Cargo run: [2026-11-30T13:44:04Z · run 46431388154 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/46431388154) · commit `af2eeeb4818f` · **failure**
 
 ![Cargo test results](docs/reports/cargo-history.svg)
-
-| Total | Passed | Failed | Errors | Skipped |
-| ---: | ---: | ---: | ---: | ---: |
-| 2753 | 2736 | [0](docs/reports/failed-tests.md) | 0 | 17 |
 
 [Show all failed tests and diagnostics](docs/reports/failed-tests.md). Cargo tests and doctests exclude the dedicated TLA+, fuzz, Miri and mutation campaigns. Filtered tests are not counted as passes or skips. [Reporting contract](https://github.com/DericHuynh/capntproto/blob/main/docs/wiki/README-Reports.md).
 

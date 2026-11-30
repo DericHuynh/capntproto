@@ -7860,7 +7860,6 @@
           "complete": true,
           "errors": 0,
           "failed": 0,
-          "failures": [],
           "passed": 2736,
           "skipped": 17,
           "suites": 209,
@@ -7870,6 +7869,29 @@
       "date": "2026-11-23T12:47:19Z",
       "run_id": 45177608862,
       "url": "https://github.com/DericHuynh/capntproto/actions/runs/45177608862"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "failure",
+      "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "cargo",
+        "note": "No measurement evidence was produced.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 46431388154
+        },
+        "source_id": null,
+        "status": "unavailable",
+        "tests": null
+      },
+      "date": "2026-11-30T13:44:04Z",
+      "run_id": 46431388154,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/46431388154"
     }
   ],
   "coverage": [
