@@ -22,7 +22,7 @@ Latest Cargo run: [2026-11-30T13:44:04Z · run 46431388154 / attempt 1](https://
 
 ### TLA+ models and Rust trace replays
 
-[2026-11-23T13:26:08Z · run 45183883085 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/45183883085) · commit `af2eeeb4818f` · **success**
+[2026-11-30T14:09:31Z · run 46435832718 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/46435832718) · commit `af2eeeb4818f` · **success**
 
 ![TLA+ Rust replay results](docs/reports/tla-history.svg)
 

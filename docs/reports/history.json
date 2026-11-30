@@ -14460,6 +14460,38 @@
       "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
       "conclusion": "success",
       "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "models",
+        "note": "Evidence passed.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 45183883085
+        },
+        "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
+        "status": "passed",
+        "tests": {
+          "command_passed": true,
+          "complete": true,
+          "errors": 0,
+          "failed": 0,
+          "passed": 233,
+          "skipped": 7,
+          "suites": 88,
+          "total": 240
+        }
+      },
+      "date": "2026-11-23T13:26:08Z",
+      "run_id": 45183883085,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/45183883085"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "success",
+      "data": {
         "charts": [
           {
             "name": "tla-outcomes",
@@ -14494,27 +14526,27 @@
                 "bars": [
                   {
                     "label": "CapnpRealtime",
-                    "value": 2278069
-                  },
-                  {
-                    "label": "RpcNativeProvisioning",
-                    "value": 139193
+                    "value": 2278372
                   },
                   {
                     "label": "RealtimeConfigBoundary",
-                    "value": 30826
+                    "value": 32132
+                  },
+                  {
+                    "label": "RpcNativeProvisioning",
+                    "value": 139272
                   },
                   {
                     "label": "StructuralEquality",
-                    "value": 19772
+                    "value": 19923
                   },
                   {
                     "label": "RealtimeReceiptLifecycle",
-                    "value": 43003
+                    "value": 43183
                   },
                   {
                     "label": "DatagramReentry",
-                    "value": 14229
+                    "value": 14410
                   },
                   {
                     "label": "BulkConfigBoundary",
@@ -14522,23 +14554,23 @@
                   },
                   {
                     "label": "RpcFieldOwners",
-                    "value": 25845
+                    "value": 25849
                   },
                   {
                     "label": "GrantRevocation",
-                    "value": 50518
+                    "value": 50509
                   },
                   {
                     "label": "ShutdownWaiters",
-                    "value": 49809
+                    "value": 49827
                   },
                   {
                     "label": "RpcNativeArbitration",
-                    "value": 23111
+                    "value": 23032
                   },
                   {
                     "label": "RpcRealtimeReceiver",
-                    "value": 34635
+                    "value": 34608
                   },
                   {
                     "label": "CapnpConformance",
@@ -14546,15 +14578,15 @@
                   },
                   {
                     "label": "RouteShutdownCompletion",
-                    "value": 17636
+                    "value": 17605
                   },
                   {
                     "label": "RpcPersistenceExpiry",
-                    "value": 11032
+                    "value": 10904
                   },
                   {
                     "label": "Other models",
-                    "value": 292076
+                    "value": 292434
                   }
                 ],
                 "title": "Generated states"
@@ -14563,27 +14595,27 @@
                 "bars": [
                   {
                     "label": "CapnpRealtime",
-                    "value": 365556
-                  },
-                  {
-                    "label": "RpcNativeProvisioning",
-                    "value": 25327
+                    "value": 365724
                   },
                   {
                     "label": "RealtimeConfigBoundary",
-                    "value": 24133
+                    "value": 25439
+                  },
+                  {
+                    "label": "RpcNativeProvisioning",
+                    "value": 25370
                   },
                   {
                     "label": "StructuralEquality",
-                    "value": 19772
+                    "value": 19923
                   },
                   {
                     "label": "RealtimeReceiptLifecycle",
-                    "value": 13701
+                    "value": 13842
                   },
                   {
                     "label": "DatagramReentry",
-                    "value": 12993
+                    "value": 13144
                   },
                   {
                     "label": "BulkConfigBoundary",
@@ -14591,23 +14623,23 @@
                   },
                   {
                     "label": "RpcFieldOwners",
-                    "value": 9932
+                    "value": 9925
                   },
                   {
                     "label": "GrantRevocation",
-                    "value": 9662
+                    "value": 9665
                   },
                   {
                     "label": "ShutdownWaiters",
-                    "value": 8026
+                    "value": 8037
                   },
                   {
                     "label": "RpcNativeArbitration",
-                    "value": 7471
+                    "value": 7478
                   },
                   {
                     "label": "RpcRealtimeReceiver",
-                    "value": 7182
+                    "value": 7208
                   },
                   {
                     "label": "CapnpConformance",
@@ -14615,15 +14647,15 @@
                   },
                   {
                     "label": "RouteShutdownCompletion",
-                    "value": 4793
+                    "value": 4778
                   },
                   {
                     "label": "RpcPersistenceExpiry",
-                    "value": 4598
+                    "value": 4547
                   },
                   {
                     "label": "Other models",
-                    "value": 101018
+                    "value": 101253
                   }
                 ],
                 "title": "Distinct states"
@@ -14640,7 +14672,7 @@
           "attempt": 1,
           "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
           "repository": "DericHuynh/capntproto",
-          "run_id": 45183883085
+          "run_id": 46435832718
         },
         "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
         "status": "passed",
@@ -14656,9 +14688,9 @@
           "total": 240
         }
       },
-      "date": "2026-11-23T13:26:08Z",
-      "run_id": 45183883085,
-      "url": "https://github.com/DericHuynh/capntproto/actions/runs/45183883085"
+      "date": "2026-11-30T14:09:31Z",
+      "run_id": 46435832718,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/46435832718"
     }
   ]
 }
