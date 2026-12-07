@@ -7892,6 +7892,52 @@
       "date": "2026-11-30T13:44:04Z",
       "run_id": 46431388154,
       "url": "https://github.com/DericHuynh/capntproto/actions/runs/46431388154"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "failure",
+      "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "cargo",
+        "note": "Lane failed or did not complete; inspect the linked CI run.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 47831313727
+        },
+        "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
+        "status": "failed",
+        "tests": {
+          "command_passed": false,
+          "complete": false,
+          "errors": 0,
+          "failed": 2,
+          "failures": [
+            {
+              "name": "generics::rust_generics_generate_working_structs_and_rpc_bindings",
+              "output": "thread 'generics::rust_generics_generate_working_structs_and_rpc_bindings' (55133) panicked at tests/schema_compiler/generics.rs:408:6:\ncalled `Result::unwrap()` on an `Err` value: \"cd \\\"/home/runner/work/capntproto/capntproto\\\" && env -u NEXTEST_PROFILE CARGO_TARGET_DIR=\\\"/home/runner/work/capntproto/capntproto/target/schema-compiler-acceptance\\\" \\\"cargo\\\" \\\"nextest\\\" \\\"run\\\" \\\"--offline\\\" \\\"--manifest-path\\\" \\\"/tmp/.tmpcTXr3u/Cargo.toml\\\": expected 0, got exit status: 102; inspect /home/runner/work/capntproto/capntproto/target/verification/schema-compiler/generics-rust.log\\nerror: failed to select a version for the requirement `pin-project-lite = \\\"^0.2.6\\\"`\\n  version 0.2.17 is yanked\\nlocation searched: crates.io index\\nrequired by package `futures-util v0.3.34`\\n    ... which satisfies dependency `futures-util = \\\"^0.3.34\\\"` of package `futures v0.3.34`\\n    ... which satisfies dependency `futures = \\\"^0.3.0\\\"` of package `capntproto-rpc v0.25.1 (/home/runner/work/capntproto/capntproto/crates/capntproto-rpc)`\\n    ... which satisfies path dependency `capnp-rpc` of package `rust-generic-acceptance v0.0.0 (/tmp/.tmpcTXr3u)`\\nnote: offline mode (via `--offline`) can sometimes cause surprising resolution failures\\nhelp: if this error is too confusing you may wish to retry without `--offline`\\nerror: command `/home/runner/.rustup/toolchains/1.97.0-x86_64-unknown-linux-gnu/bin/cargo '--color=never' metadata --manifest-path /tmp/.tmpcTXr3u/Cargo.toml '--format-version=1' --all-features --filter-platform x86_64-unknown-linux-gnu --offline` failed with exit status: 101\\n\"\nstack backtrace:\n   0: __rustc::rust_begin_unwind\n   1: core::panicking::panic_fmt\n   2: core::result::unwrap_failed\n   3: schema_compiler::generics::rust_generics_generate_working_structs_and_rpc_bindings\n   4: schema_compiler::generics::rust_generics_generate_working_structs_and_rpc_bindings::{closure#0}\n   5: <schema_compiler::generics::rust_generics_generate_working_structs_and_rpc_bindings::{closure#0} as core::ops::function::FnOnce<()>>::call_once\nnote: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.\n\nrunning 1 test\ntest generics::rust_generics_generate_working_structs_and_rpc_bindings ... FAILED\n\nfailures:\n\nfailures:\n    generics::rust_generics_generate_working_structs_and_rpc_bindings\n\ntest result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 42 filtered out; finished in 0.32s\n\n\n\nthread 'generics::rust_generics_generate_working_structs_and_rpc_bindings' (55133) panicked at tests/schema_compiler/generics.rs:408:6:\ncalled `Result::unwrap()` on an `Err` value: \"cd \\\"/home/runner/work/capntproto/capntproto\\\" && env -u NEXTEST_PROFILE CARGO_TARGET_DIR=\\\"/home/runner/work/capntproto/capntproto/target/schema-compiler-acceptance\\\" \\\"cargo\\\" \\\"nextest\\\" \\\"run\\\" \\\"--offline\\\" \\\"--manifest-path\\\" \\\"/tmp/.tmpcTXr3u/Cargo.toml\\\": expected 0, got exit status: 102; inspect /home/runner/work/capntproto/capntproto/target/verification/schema-compiler/generics-rust.log\\nerror: failed to select a version for the requirement `pin-project-lite = \\\"^0.2.6\\\"`\\n  version 0.2.17 is yanked\\nlocation searched: crates.io index\\nrequired by package `futures-util v0.3.34`\\n    ... which satisfies dependency `futures-util = \\\"^0.3.34\\\"` of package `futures v0.3.34`\\n    ... which satisfies dependency `futures = \\\"^0.3.0\\\"` of package `capntproto-rpc v0.25.1 (/home/runner/work/capntproto/capntproto/crates/capntproto-rpc)`\\n    ... which satisfies path dependency `capnp-rpc` of package `rust-generic-acceptance v0.0.0 (/tmp/.tmpcTXr3u)`\\nnote: offline mode (via `--offline`) can sometimes cause surprising resolution failures\\nhelp: if this error is too confusing you may wish to retry without `--offline`\\nerror: command `/home/runner/.rustup/toolchains/1.97.0-x86_64-unknown-linux-gnu/bin/cargo '--color=never' metadata --manifest-path /tmp/.tmpcTXr3u/Cargo.toml '--format-version=1' --all-features --filter-platform x86_64-unknown-linux-gnu --offline` failed with exit status: 101\\n\"\nstack backtrace:\n   0: __rustc::rust_begin_unwind\n   1: core::panic",
+              "suite": "capntproto::schema_compiler",
+              "truncated": true
+            },
+            {
+              "name": "interfaces::rust_interfaces_generate_working_rpc_bindings",
+              "output": "thread 'interfaces::rust_interfaces_generate_working_rpc_bindings' (56315) panicked at tests/schema_compiler/interfaces.rs:420:6:\ncalled `Result::unwrap()` on an `Err` value: \"cd \\\"/home/runner/work/capntproto/capntproto\\\" && env -u NEXTEST_PROFILE CARGO_TARGET_DIR=\\\"/home/runner/work/capntproto/capntproto/target/schema-compiler-acceptance\\\" \\\"cargo\\\" \\\"nextest\\\" \\\"run\\\" \\\"--offline\\\" \\\"--manifest-path\\\" \\\"/tmp/.tmpIwxFHr/Cargo.toml\\\": expected 0, got exit status: 102; inspect /home/runner/work/capntproto/capntproto/target/verification/schema-compiler/interfaces-rust.log\\nerror: failed to select a version for the requirement `pin-project-lite = \\\"^0.2.6\\\"`\\n  version 0.2.17 is yanked\\nlocation searched: crates.io index\\nrequired by package `futures-util v0.3.34`\\n    ... which satisfies dependency `futures-util = \\\"^0.3.34\\\"` of package `futures v0.3.34`\\n    ... which satisfies dependency `futures = \\\"^0.3.0\\\"` of package `capntproto-rpc v0.25.1 (/home/runner/work/capntproto/capntproto/crates/capntproto-rpc)`\\n    ... which satisfies path dependency `capnp-rpc` of package `rust-interface-acceptance v0.0.0 (/tmp/.tmpIwxFHr)`\\nnote: offline mode (via `--offline`) can sometimes cause surprising resolution failures\\nhelp: if this error is too confusing you may wish to retry without `--offline`\\nerror: command `/home/runner/.rustup/toolchains/1.97.0-x86_64-unknown-linux-gnu/bin/cargo '--color=never' metadata --manifest-path /tmp/.tmpIwxFHr/Cargo.toml '--format-version=1' --all-features --filter-platform x86_64-unknown-linux-gnu --offline` failed with exit status: 101\\n\"\nstack backtrace:\n   0: __rustc::rust_begin_unwind\n   1: core::panicking::panic_fmt\n   2: core::result::unwrap_failed\n   3: schema_compiler::interfaces::rust_interfaces_generate_working_rpc_bindings\n   4: schema_compiler::interfaces::rust_interfaces_generate_working_rpc_bindings::{closure#0}\n   5: <schema_compiler::interfaces::rust_interfaces_generate_working_rpc_bindings::{closure#0} as core::ops::function::FnOnce<()>>::call_once\nnote: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.\n\nrunning 1 test\ntest interfaces::rust_interfaces_generate_working_rpc_bindings ... FAILED\n\nfailures:\n\nfailures:\n    interfaces::rust_interfaces_generate_working_rpc_bindings\n\ntest result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 42 filtered out; finished in 0.30s\n\n\n\nthread 'interfaces::rust_interfaces_generate_working_rpc_bindings' (56315) panicked at tests/schema_compiler/interfaces.rs:420:6:\ncalled `Result::unwrap()` on an `Err` value: \"cd \\\"/home/runner/work/capntproto/capntproto\\\" && env -u NEXTEST_PROFILE CARGO_TARGET_DIR=\\\"/home/runner/work/capntproto/capntproto/target/schema-compiler-acceptance\\\" \\\"cargo\\\" \\\"nextest\\\" \\\"run\\\" \\\"--offline\\\" \\\"--manifest-path\\\" \\\"/tmp/.tmpIwxFHr/Cargo.toml\\\": expected 0, got exit status: 102; inspect /home/runner/work/capntproto/capntproto/target/verification/schema-compiler/interfaces-rust.log\\nerror: failed to select a version for the requirement `pin-project-lite = \\\"^0.2.6\\\"`\\n  version 0.2.17 is yanked\\nlocation searched: crates.io index\\nrequired by package `futures-util v0.3.34`\\n    ... which satisfies dependency `futures-util = \\\"^0.3.34\\\"` of package `futures v0.3.34`\\n    ... which satisfies dependency `futures = \\\"^0.3.0\\\"` of package `capntproto-rpc v0.25.1 (/home/runner/work/capntproto/capntproto/crates/capntproto-rpc)`\\n    ... which satisfies path dependency `capnp-rpc` of package `rust-interface-acceptance v0.0.0 (/tmp/.tmpIwxFHr)`\\nnote: offline mode (via `--offline`) can sometimes cause surprising resolution failures\\nhelp: if this error is too confusing you may wish to retry without `--offline`\\nerror: command `/home/runner/.rustup/toolchains/1.97.0-x86_64-unknown-linux-gnu/bin/cargo '--color=never' metadata --manifest-path /tmp/.tmpIwxFHr/Cargo.toml '--format-version=1' --all-features --filter-platform x86_64-unknown-linux-gnu --offline` failed with exit status: 101\\n\"\nstack backtrace:\n   0: __rustc::rust_begin_unwind\n   1: core::panicking::panic_fmt\n   2: core::result::unwrap_f",
+              "suite": "capntproto::schema_compiler",
+              "truncated": true
+            }
+          ],
+          "passed": 2734,
+          "skipped": 17,
+          "suites": 209,
+          "total": 2753
+        }
+      },
+      "date": "2026-12-07T13:30:34Z",
+      "run_id": 47831313727,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/47831313727"
     }
   ],
   "coverage": [

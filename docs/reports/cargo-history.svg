@@ -5,234 +5,240 @@
 <text x="35.00" y="45.00" font-size="27" fill="#1e293b">Capntproto — Cargo Test Results</text>
 <text x="35.00" y="78.00" font-size="15" fill="#64748b">Nextest and doctest results · selected partition · counts per CI run · UTC</text>
 <text x="70.00" y="115.00" font-size="16" fill="#0868d4">Total</text>
-<polyline points="80.00,386.59 93.98,370.45 98.34,369.56 99.88,368.92 114.59,367.90 115.91,367.40 124.53,353.28 128.67,353.28 168.54,346.29 296.07,346.29 312.78,263.02 337.23,260.60 338.62,259.71 339.46,259.59 352.04,255.90 358.05,254.63 360.92,254.63 372.57,251.32 461.13,251.32 619.14,212.04 620.93,211.91 625.76,210.39 628.18,210.39 631.51,209.50 637.26,209.11 643.19,208.35 645.99,208.10 647.80,207.21 649.69,206.57 681.89,203.27 685.22,200.98 762.02,181.65 763.51,181.53 764.68,181.53 766.11,181.40 769.15,180.51 779.01,180.00 797.41,180.00 964.80,180.00 1131.60,180.00 1300.00,180.00" fill="none" stroke="#0868d4" stroke-width="2.3"/>
+<polyline points="80.00,386.59 90.97,370.45 94.39,369.56 95.60,368.92 107.14,367.90 108.17,367.40 114.94,353.28 118.19,353.28 149.48,346.29 249.55,346.29 262.67,263.02 281.85,260.60 282.94,259.71 283.60,259.59 293.47,255.90 298.19,254.63 300.44,254.63 309.58,251.32 379.07,251.32 503.06,212.04 504.47,211.91 508.26,210.39 510.15,210.39 512.77,209.50 517.29,209.11 521.93,208.35 524.13,208.10 525.55,207.21 527.04,206.57 552.31,203.27 554.91,200.98 615.18,181.65 616.35,181.53 617.27,181.53 618.39,181.40 620.78,180.51 628.51,180.00 642.95,180.00 774.30,180.00 905.19,180.00 1037.34,180.00 1300.00,180.00" fill="none" stroke="#0868d4" stroke-width="2.3"/>
 <circle cx="80.00" cy="386.59" r="3" fill="#0868d4"><title>2026-10-03T09:31:53Z: 1128</title></circle>
-<circle cx="93.98" cy="370.45" r="3" fill="#0868d4"><title>2026-10-03T23:35:28Z: 1255</title></circle>
-<circle cx="98.34" cy="369.56" r="3" fill="#0868d4"><title>2026-10-04T03:58:44Z: 1262</title></circle>
-<circle cx="99.88" cy="368.92" r="3" fill="#0868d4"><title>2026-10-04T05:32:01Z: 1267</title></circle>
-<circle cx="114.59" cy="367.90" r="3" fill="#0868d4"><title>2026-10-04T20:19:36Z: 1275</title></circle>
-<circle cx="115.91" cy="367.40" r="3" fill="#0868d4"><title>2026-10-04T21:39:01Z: 1279</title></circle>
-<circle cx="124.53" cy="353.28" r="3" fill="#0868d4"><title>2026-10-05T06:19:17Z: 1390</title></circle>
-<circle cx="128.67" cy="353.28" r="3" fill="#0868d4"><title>2026-10-05T10:29:14Z: 1390</title></circle>
-<circle cx="168.54" cy="346.29" r="3" fill="#0868d4"><title>2026-10-07T02:35:55Z: 1445</title></circle>
-<circle cx="296.07" cy="346.29" r="3" fill="#0868d4"><title>2026-10-12T10:53:06Z: 1445</title></circle>
-<circle cx="312.78" cy="263.02" r="3" fill="#0868d4"><title>2026-10-13T03:42:00Z: 2100</title></circle>
-<circle cx="337.23" cy="260.60" r="3" fill="#0868d4"><title>2026-10-14T04:17:37Z: 2119</title></circle>
-<circle cx="338.62" cy="259.71" r="3" fill="#0868d4"><title>2026-10-14T05:41:25Z: 2126</title></circle>
-<circle cx="339.46" cy="259.59" r="3" fill="#0868d4"><title>2026-10-14T06:32:00Z: 2127</title></circle>
-<circle cx="352.04" cy="255.90" r="3" fill="#0868d4"><title>2026-10-14T19:11:29Z: 2156</title></circle>
-<circle cx="358.05" cy="254.63" r="3" fill="#0868d4"><title>2026-10-15T01:14:01Z: 2166</title></circle>
-<circle cx="360.92" cy="254.63" r="3" fill="#0868d4"><title>2026-10-15T04:07:12Z: 2166</title></circle>
-<circle cx="372.57" cy="251.32" r="3" fill="#0868d4"><title>2026-10-15T15:50:28Z: 2192</title></circle>
-<circle cx="461.13" cy="251.32" r="3" fill="#0868d4"><title>2026-10-19T08:55:25Z: 2192</title></circle>
-<circle cx="619.14" cy="212.04" r="3" fill="#0868d4"><title>2026-10-25T23:52:32Z: 2501</title></circle>
-<path d="M 619.14 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
-<circle cx="620.93" cy="211.91" r="3" fill="#0868d4"><title>2026-10-26T01:40:39Z: 2502</title></circle>
-<path d="M 620.93 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
-<circle cx="625.76" cy="210.39" r="3" fill="#0868d4"><title>2026-10-26T06:32:22Z: 2514</title></circle>
-<path d="M 625.76 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
-<circle cx="628.18" cy="210.39" r="3" fill="#0868d4"><title>2026-10-26T08:58:04Z: 2514</title></circle>
-<path d="M 628.18 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
-<circle cx="631.51" cy="209.50" r="3" fill="#0868d4"><title>2026-10-26T12:19:08Z: 2521</title></circle>
-<path d="M 631.51 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
-<circle cx="637.26" cy="209.11" r="3" fill="#0868d4"><title>2026-10-26T18:06:40Z: 2524</title></circle>
-<circle cx="643.19" cy="208.35" r="3" fill="#0868d4"><title>2026-10-27T00:04:04Z: 2530</title></circle>
-<circle cx="645.99" cy="208.10" r="3" fill="#0868d4"><title>2026-10-27T02:53:17Z: 2532</title></circle>
-<circle cx="647.80" cy="207.21" r="3" fill="#0868d4"><title>2026-10-27T04:42:31Z: 2539</title></circle>
-<circle cx="649.69" cy="206.57" r="3" fill="#0868d4"><title>2026-10-27T06:36:41Z: 2544</title></circle>
-<circle cx="681.89" cy="203.27" r="3" fill="#0868d4"><title>2026-10-28T15:00:10Z: 2570</title></circle>
-<circle cx="685.22" cy="200.98" r="3" fill="#0868d4"><title>2026-10-28T18:20:49Z: 2588</title></circle>
-<path d="M 685.22 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
-<circle cx="762.02" cy="181.65" r="3" fill="#0868d4"><title>2026-10-31T23:36:34Z: 2740</title></circle>
-<path d="M 762.02 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
-<circle cx="763.51" cy="181.53" r="3" fill="#0868d4"><title>2026-11-01T01:06:40Z: 2741</title></circle>
-<circle cx="764.68" cy="181.53" r="3" fill="#0868d4"><title>2026-11-01T02:17:11Z: 2741</title></circle>
-<circle cx="766.11" cy="181.40" r="3" fill="#0868d4"><title>2026-11-01T03:43:19Z: 2742</title></circle>
-<circle cx="769.15" cy="180.51" r="3" fill="#0868d4"><title>2026-11-01T06:46:49Z: 2749</title></circle>
-<circle cx="779.01" cy="180.00" r="3" fill="#0868d4"><title>2026-11-01T16:41:43Z: 2753</title></circle>
-<circle cx="797.41" cy="180.00" r="3" fill="#0868d4"><title>2026-11-02T11:12:27Z: 2753</title></circle>
-<circle cx="964.80" cy="180.00" r="3" fill="#0868d4"><title>2026-11-09T11:35:34Z: 2753</title></circle>
-<circle cx="1131.60" cy="180.00" r="3" fill="#0868d4"><title>2026-11-16T11:23:12Z: 2753</title></circle>
-<circle cx="1300.00" cy="180.00" r="3" fill="#0868d4"><title>2026-11-23T12:47:19Z: 2753</title></circle>
+<circle cx="90.97" cy="370.45" r="3" fill="#0868d4"><title>2026-10-03T23:35:28Z: 1255</title></circle>
+<circle cx="94.39" cy="369.56" r="3" fill="#0868d4"><title>2026-10-04T03:58:44Z: 1262</title></circle>
+<circle cx="95.60" cy="368.92" r="3" fill="#0868d4"><title>2026-10-04T05:32:01Z: 1267</title></circle>
+<circle cx="107.14" cy="367.90" r="3" fill="#0868d4"><title>2026-10-04T20:19:36Z: 1275</title></circle>
+<circle cx="108.17" cy="367.40" r="3" fill="#0868d4"><title>2026-10-04T21:39:01Z: 1279</title></circle>
+<circle cx="114.94" cy="353.28" r="3" fill="#0868d4"><title>2026-10-05T06:19:17Z: 1390</title></circle>
+<circle cx="118.19" cy="353.28" r="3" fill="#0868d4"><title>2026-10-05T10:29:14Z: 1390</title></circle>
+<circle cx="149.48" cy="346.29" r="3" fill="#0868d4"><title>2026-10-07T02:35:55Z: 1445</title></circle>
+<circle cx="249.55" cy="346.29" r="3" fill="#0868d4"><title>2026-10-12T10:53:06Z: 1445</title></circle>
+<circle cx="262.67" cy="263.02" r="3" fill="#0868d4"><title>2026-10-13T03:42:00Z: 2100</title></circle>
+<circle cx="281.85" cy="260.60" r="3" fill="#0868d4"><title>2026-10-14T04:17:37Z: 2119</title></circle>
+<circle cx="282.94" cy="259.71" r="3" fill="#0868d4"><title>2026-10-14T05:41:25Z: 2126</title></circle>
+<circle cx="283.60" cy="259.59" r="3" fill="#0868d4"><title>2026-10-14T06:32:00Z: 2127</title></circle>
+<circle cx="293.47" cy="255.90" r="3" fill="#0868d4"><title>2026-10-14T19:11:29Z: 2156</title></circle>
+<circle cx="298.19" cy="254.63" r="3" fill="#0868d4"><title>2026-10-15T01:14:01Z: 2166</title></circle>
+<circle cx="300.44" cy="254.63" r="3" fill="#0868d4"><title>2026-10-15T04:07:12Z: 2166</title></circle>
+<circle cx="309.58" cy="251.32" r="3" fill="#0868d4"><title>2026-10-15T15:50:28Z: 2192</title></circle>
+<circle cx="379.07" cy="251.32" r="3" fill="#0868d4"><title>2026-10-19T08:55:25Z: 2192</title></circle>
+<circle cx="503.06" cy="212.04" r="3" fill="#0868d4"><title>2026-10-25T23:52:32Z: 2501</title></circle>
+<path d="M 503.06 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
+<circle cx="504.47" cy="211.91" r="3" fill="#0868d4"><title>2026-10-26T01:40:39Z: 2502</title></circle>
+<path d="M 504.47 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
+<circle cx="508.26" cy="210.39" r="3" fill="#0868d4"><title>2026-10-26T06:32:22Z: 2514</title></circle>
+<path d="M 508.26 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
+<circle cx="510.15" cy="210.39" r="3" fill="#0868d4"><title>2026-10-26T08:58:04Z: 2514</title></circle>
+<path d="M 510.15 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
+<circle cx="512.77" cy="209.50" r="3" fill="#0868d4"><title>2026-10-26T12:19:08Z: 2521</title></circle>
+<path d="M 512.77 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
+<circle cx="517.29" cy="209.11" r="3" fill="#0868d4"><title>2026-10-26T18:06:40Z: 2524</title></circle>
+<circle cx="521.93" cy="208.35" r="3" fill="#0868d4"><title>2026-10-27T00:04:04Z: 2530</title></circle>
+<circle cx="524.13" cy="208.10" r="3" fill="#0868d4"><title>2026-10-27T02:53:17Z: 2532</title></circle>
+<circle cx="525.55" cy="207.21" r="3" fill="#0868d4"><title>2026-10-27T04:42:31Z: 2539</title></circle>
+<circle cx="527.04" cy="206.57" r="3" fill="#0868d4"><title>2026-10-27T06:36:41Z: 2544</title></circle>
+<circle cx="552.31" cy="203.27" r="3" fill="#0868d4"><title>2026-10-28T15:00:10Z: 2570</title></circle>
+<circle cx="554.91" cy="200.98" r="3" fill="#0868d4"><title>2026-10-28T18:20:49Z: 2588</title></circle>
+<path d="M 554.91 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
+<circle cx="615.18" cy="181.65" r="3" fill="#0868d4"><title>2026-10-31T23:36:34Z: 2740</title></circle>
+<path d="M 615.18 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
+<circle cx="616.35" cy="181.53" r="3" fill="#0868d4"><title>2026-11-01T01:06:40Z: 2741</title></circle>
+<circle cx="617.27" cy="181.53" r="3" fill="#0868d4"><title>2026-11-01T02:17:11Z: 2741</title></circle>
+<circle cx="618.39" cy="181.40" r="3" fill="#0868d4"><title>2026-11-01T03:43:19Z: 2742</title></circle>
+<circle cx="620.78" cy="180.51" r="3" fill="#0868d4"><title>2026-11-01T06:46:49Z: 2749</title></circle>
+<circle cx="628.51" cy="180.00" r="3" fill="#0868d4"><title>2026-11-01T16:41:43Z: 2753</title></circle>
+<circle cx="642.95" cy="180.00" r="3" fill="#0868d4"><title>2026-11-02T11:12:27Z: 2753</title></circle>
+<circle cx="774.30" cy="180.00" r="3" fill="#0868d4"><title>2026-11-09T11:35:34Z: 2753</title></circle>
+<circle cx="905.19" cy="180.00" r="3" fill="#0868d4"><title>2026-11-16T11:23:12Z: 2753</title></circle>
+<circle cx="1037.34" cy="180.00" r="3" fill="#0868d4"><title>2026-11-23T12:47:19Z: 2753</title></circle>
+<circle cx="1300.00" cy="180.00" r="3" fill="#0868d4"><title>2026-12-07T13:30:34Z: 2753</title></circle>
+<path d="M 1300.00 160 V 540" stroke="#ef4444" stroke-dasharray="2 5"/>
 <text x="10.00" y="530.00" font-size="12" fill="#64748b">0</text>
 <text x="10.00" y="442.50" font-size="12" fill="#64748b">688</text>
 <text x="10.00" y="355.00" font-size="12" fill="#64748b">1376</text>
 <text x="10.00" y="267.50" font-size="12" fill="#64748b">2065</text>
 <text x="10.00" y="180.00" font-size="12" fill="#64748b">2753</text>
 <text x="80.00" y="565.00" font-size="13" fill="#64748b">2026-10-03 09:31 UTC</text>
-<text x="1060.00" y="565.00" font-size="13" fill="#64748b">2026-11-23 12:47 UTC</text>
+<text x="1060.00" y="565.00" font-size="13" fill="#64748b">2026-12-07 13:30 UTC</text>
 <text x="220.00" y="115.00" font-size="16" fill="#00ac7b">Pass</text>
-<polyline points="80.00,387.86 93.98,372.86 98.34,371.97 99.88,371.34 114.59,370.32 115.91,369.81 124.53,355.83 128.67,355.83 168.54,348.83 296.07,348.83 312.78,265.56 337.23,263.15 338.62,262.26 339.46,262.13 352.04,258.44 358.05,257.17 360.92,257.17 372.57,253.86 461.13,253.86 619.14,215.47 620.93,215.60 625.76,213.69 628.18,213.94 631.51,212.67 637.26,211.66 643.19,210.89 645.99,210.64 647.80,209.75 649.69,209.11 681.89,205.81 685.22,203.65 762.02,184.07 763.51,183.69 764.68,183.69 766.11,183.56 769.15,182.67 779.01,182.16 797.41,182.16 964.80,182.16 1131.60,182.16 1300.00,182.16" fill="none" stroke="#00ac7b" stroke-width="2.3"/>
+<polyline points="80.00,387.86 90.97,372.86 94.39,371.97 95.60,371.34 107.14,370.32 108.17,369.81 114.94,355.83 118.19,355.83 149.48,348.83 249.55,348.83 262.67,265.56 281.85,263.15 282.94,262.26 283.60,262.13 293.47,258.44 298.19,257.17 300.44,257.17 309.58,253.86 379.07,253.86 503.06,215.47 504.47,215.60 508.26,213.69 510.15,213.94 512.77,212.67 517.29,211.66 521.93,210.89 524.13,210.64 525.55,209.75 527.04,209.11 552.31,205.81 554.91,203.65 615.18,184.07 616.35,183.69 617.27,183.69 618.39,183.56 620.78,182.67 628.51,182.16 642.95,182.16 774.30,182.16 905.19,182.16 1037.34,182.16 1300.00,182.42" fill="none" stroke="#00ac7b" stroke-width="2.3"/>
 <circle cx="80.00" cy="387.86" r="3" fill="#00ac7b"><title>2026-10-03T09:31:53Z: 1118</title></circle>
-<circle cx="93.98" cy="372.86" r="3" fill="#00ac7b"><title>2026-10-03T23:35:28Z: 1236</title></circle>
-<circle cx="98.34" cy="371.97" r="3" fill="#00ac7b"><title>2026-10-04T03:58:44Z: 1243</title></circle>
-<circle cx="99.88" cy="371.34" r="3" fill="#00ac7b"><title>2026-10-04T05:32:01Z: 1248</title></circle>
-<circle cx="114.59" cy="370.32" r="3" fill="#00ac7b"><title>2026-10-04T20:19:36Z: 1256</title></circle>
-<circle cx="115.91" cy="369.81" r="3" fill="#00ac7b"><title>2026-10-04T21:39:01Z: 1260</title></circle>
-<circle cx="124.53" cy="355.83" r="3" fill="#00ac7b"><title>2026-10-05T06:19:17Z: 1370</title></circle>
-<circle cx="128.67" cy="355.83" r="3" fill="#00ac7b"><title>2026-10-05T10:29:14Z: 1370</title></circle>
-<circle cx="168.54" cy="348.83" r="3" fill="#00ac7b"><title>2026-10-07T02:35:55Z: 1425</title></circle>
-<circle cx="296.07" cy="348.83" r="3" fill="#00ac7b"><title>2026-10-12T10:53:06Z: 1425</title></circle>
-<circle cx="312.78" cy="265.56" r="3" fill="#00ac7b"><title>2026-10-13T03:42:00Z: 2080</title></circle>
-<circle cx="337.23" cy="263.15" r="3" fill="#00ac7b"><title>2026-10-14T04:17:37Z: 2099</title></circle>
-<circle cx="338.62" cy="262.26" r="3" fill="#00ac7b"><title>2026-10-14T05:41:25Z: 2106</title></circle>
-<circle cx="339.46" cy="262.13" r="3" fill="#00ac7b"><title>2026-10-14T06:32:00Z: 2107</title></circle>
-<circle cx="352.04" cy="258.44" r="3" fill="#00ac7b"><title>2026-10-14T19:11:29Z: 2136</title></circle>
-<circle cx="358.05" cy="257.17" r="3" fill="#00ac7b"><title>2026-10-15T01:14:01Z: 2146</title></circle>
-<circle cx="360.92" cy="257.17" r="3" fill="#00ac7b"><title>2026-10-15T04:07:12Z: 2146</title></circle>
-<circle cx="372.57" cy="253.86" r="3" fill="#00ac7b"><title>2026-10-15T15:50:28Z: 2172</title></circle>
-<circle cx="461.13" cy="253.86" r="3" fill="#00ac7b"><title>2026-10-19T08:55:25Z: 2172</title></circle>
-<circle cx="619.14" cy="215.47" r="3" fill="#00ac7b"><title>2026-10-25T23:52:32Z: 2474</title></circle>
-<circle cx="620.93" cy="215.60" r="3" fill="#00ac7b"><title>2026-10-26T01:40:39Z: 2473</title></circle>
-<circle cx="625.76" cy="213.69" r="3" fill="#00ac7b"><title>2026-10-26T06:32:22Z: 2488</title></circle>
-<circle cx="628.18" cy="213.94" r="3" fill="#00ac7b"><title>2026-10-26T08:58:04Z: 2486</title></circle>
-<circle cx="631.51" cy="212.67" r="3" fill="#00ac7b"><title>2026-10-26T12:19:08Z: 2496</title></circle>
-<circle cx="637.26" cy="211.66" r="3" fill="#00ac7b"><title>2026-10-26T18:06:40Z: 2504</title></circle>
-<circle cx="643.19" cy="210.89" r="3" fill="#00ac7b"><title>2026-10-27T00:04:04Z: 2510</title></circle>
-<circle cx="645.99" cy="210.64" r="3" fill="#00ac7b"><title>2026-10-27T02:53:17Z: 2512</title></circle>
-<circle cx="647.80" cy="209.75" r="3" fill="#00ac7b"><title>2026-10-27T04:42:31Z: 2519</title></circle>
-<circle cx="649.69" cy="209.11" r="3" fill="#00ac7b"><title>2026-10-27T06:36:41Z: 2524</title></circle>
-<circle cx="681.89" cy="205.81" r="3" fill="#00ac7b"><title>2026-10-28T15:00:10Z: 2550</title></circle>
-<circle cx="685.22" cy="203.65" r="3" fill="#00ac7b"><title>2026-10-28T18:20:49Z: 2567</title></circle>
-<circle cx="762.02" cy="184.07" r="3" fill="#00ac7b"><title>2026-10-31T23:36:34Z: 2721</title></circle>
-<circle cx="763.51" cy="183.69" r="3" fill="#00ac7b"><title>2026-11-01T01:06:40Z: 2724</title></circle>
-<circle cx="764.68" cy="183.69" r="3" fill="#00ac7b"><title>2026-11-01T02:17:11Z: 2724</title></circle>
-<circle cx="766.11" cy="183.56" r="3" fill="#00ac7b"><title>2026-11-01T03:43:19Z: 2725</title></circle>
-<circle cx="769.15" cy="182.67" r="3" fill="#00ac7b"><title>2026-11-01T06:46:49Z: 2732</title></circle>
-<circle cx="779.01" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-01T16:41:43Z: 2736</title></circle>
-<circle cx="797.41" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-02T11:12:27Z: 2736</title></circle>
-<circle cx="964.80" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-09T11:35:34Z: 2736</title></circle>
-<circle cx="1131.60" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-16T11:23:12Z: 2736</title></circle>
-<circle cx="1300.00" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-23T12:47:19Z: 2736</title></circle>
+<circle cx="90.97" cy="372.86" r="3" fill="#00ac7b"><title>2026-10-03T23:35:28Z: 1236</title></circle>
+<circle cx="94.39" cy="371.97" r="3" fill="#00ac7b"><title>2026-10-04T03:58:44Z: 1243</title></circle>
+<circle cx="95.60" cy="371.34" r="3" fill="#00ac7b"><title>2026-10-04T05:32:01Z: 1248</title></circle>
+<circle cx="107.14" cy="370.32" r="3" fill="#00ac7b"><title>2026-10-04T20:19:36Z: 1256</title></circle>
+<circle cx="108.17" cy="369.81" r="3" fill="#00ac7b"><title>2026-10-04T21:39:01Z: 1260</title></circle>
+<circle cx="114.94" cy="355.83" r="3" fill="#00ac7b"><title>2026-10-05T06:19:17Z: 1370</title></circle>
+<circle cx="118.19" cy="355.83" r="3" fill="#00ac7b"><title>2026-10-05T10:29:14Z: 1370</title></circle>
+<circle cx="149.48" cy="348.83" r="3" fill="#00ac7b"><title>2026-10-07T02:35:55Z: 1425</title></circle>
+<circle cx="249.55" cy="348.83" r="3" fill="#00ac7b"><title>2026-10-12T10:53:06Z: 1425</title></circle>
+<circle cx="262.67" cy="265.56" r="3" fill="#00ac7b"><title>2026-10-13T03:42:00Z: 2080</title></circle>
+<circle cx="281.85" cy="263.15" r="3" fill="#00ac7b"><title>2026-10-14T04:17:37Z: 2099</title></circle>
+<circle cx="282.94" cy="262.26" r="3" fill="#00ac7b"><title>2026-10-14T05:41:25Z: 2106</title></circle>
+<circle cx="283.60" cy="262.13" r="3" fill="#00ac7b"><title>2026-10-14T06:32:00Z: 2107</title></circle>
+<circle cx="293.47" cy="258.44" r="3" fill="#00ac7b"><title>2026-10-14T19:11:29Z: 2136</title></circle>
+<circle cx="298.19" cy="257.17" r="3" fill="#00ac7b"><title>2026-10-15T01:14:01Z: 2146</title></circle>
+<circle cx="300.44" cy="257.17" r="3" fill="#00ac7b"><title>2026-10-15T04:07:12Z: 2146</title></circle>
+<circle cx="309.58" cy="253.86" r="3" fill="#00ac7b"><title>2026-10-15T15:50:28Z: 2172</title></circle>
+<circle cx="379.07" cy="253.86" r="3" fill="#00ac7b"><title>2026-10-19T08:55:25Z: 2172</title></circle>
+<circle cx="503.06" cy="215.47" r="3" fill="#00ac7b"><title>2026-10-25T23:52:32Z: 2474</title></circle>
+<circle cx="504.47" cy="215.60" r="3" fill="#00ac7b"><title>2026-10-26T01:40:39Z: 2473</title></circle>
+<circle cx="508.26" cy="213.69" r="3" fill="#00ac7b"><title>2026-10-26T06:32:22Z: 2488</title></circle>
+<circle cx="510.15" cy="213.94" r="3" fill="#00ac7b"><title>2026-10-26T08:58:04Z: 2486</title></circle>
+<circle cx="512.77" cy="212.67" r="3" fill="#00ac7b"><title>2026-10-26T12:19:08Z: 2496</title></circle>
+<circle cx="517.29" cy="211.66" r="3" fill="#00ac7b"><title>2026-10-26T18:06:40Z: 2504</title></circle>
+<circle cx="521.93" cy="210.89" r="3" fill="#00ac7b"><title>2026-10-27T00:04:04Z: 2510</title></circle>
+<circle cx="524.13" cy="210.64" r="3" fill="#00ac7b"><title>2026-10-27T02:53:17Z: 2512</title></circle>
+<circle cx="525.55" cy="209.75" r="3" fill="#00ac7b"><title>2026-10-27T04:42:31Z: 2519</title></circle>
+<circle cx="527.04" cy="209.11" r="3" fill="#00ac7b"><title>2026-10-27T06:36:41Z: 2524</title></circle>
+<circle cx="552.31" cy="205.81" r="3" fill="#00ac7b"><title>2026-10-28T15:00:10Z: 2550</title></circle>
+<circle cx="554.91" cy="203.65" r="3" fill="#00ac7b"><title>2026-10-28T18:20:49Z: 2567</title></circle>
+<circle cx="615.18" cy="184.07" r="3" fill="#00ac7b"><title>2026-10-31T23:36:34Z: 2721</title></circle>
+<circle cx="616.35" cy="183.69" r="3" fill="#00ac7b"><title>2026-11-01T01:06:40Z: 2724</title></circle>
+<circle cx="617.27" cy="183.69" r="3" fill="#00ac7b"><title>2026-11-01T02:17:11Z: 2724</title></circle>
+<circle cx="618.39" cy="183.56" r="3" fill="#00ac7b"><title>2026-11-01T03:43:19Z: 2725</title></circle>
+<circle cx="620.78" cy="182.67" r="3" fill="#00ac7b"><title>2026-11-01T06:46:49Z: 2732</title></circle>
+<circle cx="628.51" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-01T16:41:43Z: 2736</title></circle>
+<circle cx="642.95" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-02T11:12:27Z: 2736</title></circle>
+<circle cx="774.30" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-09T11:35:34Z: 2736</title></circle>
+<circle cx="905.19" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-16T11:23:12Z: 2736</title></circle>
+<circle cx="1037.34" cy="182.16" r="3" fill="#00ac7b"><title>2026-11-23T12:47:19Z: 2736</title></circle>
+<circle cx="1300.00" cy="182.42" r="3" fill="#00ac7b"><title>2026-12-07T13:30:34Z: 2734</title></circle>
 <text x="370.00" y="115.00" font-size="16" fill="#ef4444">Fail</text>
-<polyline points="80.00,530.00 93.98,530.00 98.34,530.00 99.88,530.00 114.59,530.00 115.91,530.00 124.53,530.00 128.67,530.00 168.54,530.00 296.07,530.00 312.78,530.00 337.23,530.00 338.62,530.00 339.46,530.00 352.04,530.00 358.05,530.00 360.92,530.00 372.57,530.00 461.13,530.00 619.14,529.11 620.93,528.86 625.76,529.24 628.18,528.98 631.51,529.36 637.26,530.00 643.19,530.00 645.99,530.00 647.80,530.00 649.69,530.00 681.89,530.00 685.22,529.87 762.02,529.75 763.51,530.00 764.68,530.00 766.11,530.00 769.15,530.00 779.01,530.00 797.41,530.00 964.80,530.00 1131.60,530.00 1300.00,530.00" fill="none" stroke="#ef4444" stroke-width="2.3"/>
+<polyline points="80.00,530.00 90.97,530.00 94.39,530.00 95.60,530.00 107.14,530.00 108.17,530.00 114.94,530.00 118.19,530.00 149.48,530.00 249.55,530.00 262.67,530.00 281.85,530.00 282.94,530.00 283.60,530.00 293.47,530.00 298.19,530.00 300.44,530.00 309.58,530.00 379.07,530.00 503.06,529.11 504.47,528.86 508.26,529.24 510.15,528.98 512.77,529.36 517.29,530.00 521.93,530.00 524.13,530.00 525.55,530.00 527.04,530.00 552.31,530.00 554.91,529.87 615.18,529.75 616.35,530.00 617.27,530.00 618.39,530.00 620.78,530.00 628.51,530.00 642.95,530.00 774.30,530.00 905.19,530.00 1037.34,530.00 1300.00,529.75" fill="none" stroke="#ef4444" stroke-width="2.3"/>
 <circle cx="80.00" cy="530.00" r="3" fill="#ef4444"><title>2026-10-03T09:31:53Z: 0</title></circle>
-<circle cx="93.98" cy="530.00" r="3" fill="#ef4444"><title>2026-10-03T23:35:28Z: 0</title></circle>
-<circle cx="98.34" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T03:58:44Z: 0</title></circle>
-<circle cx="99.88" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T05:32:01Z: 0</title></circle>
-<circle cx="114.59" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T20:19:36Z: 0</title></circle>
-<circle cx="115.91" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T21:39:01Z: 0</title></circle>
-<circle cx="124.53" cy="530.00" r="3" fill="#ef4444"><title>2026-10-05T06:19:17Z: 0</title></circle>
-<circle cx="128.67" cy="530.00" r="3" fill="#ef4444"><title>2026-10-05T10:29:14Z: 0</title></circle>
-<circle cx="168.54" cy="530.00" r="3" fill="#ef4444"><title>2026-10-07T02:35:55Z: 0</title></circle>
-<circle cx="296.07" cy="530.00" r="3" fill="#ef4444"><title>2026-10-12T10:53:06Z: 0</title></circle>
-<circle cx="312.78" cy="530.00" r="3" fill="#ef4444"><title>2026-10-13T03:42:00Z: 0</title></circle>
-<circle cx="337.23" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T04:17:37Z: 0</title></circle>
-<circle cx="338.62" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T05:41:25Z: 0</title></circle>
-<circle cx="339.46" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T06:32:00Z: 0</title></circle>
-<circle cx="352.04" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T19:11:29Z: 0</title></circle>
-<circle cx="358.05" cy="530.00" r="3" fill="#ef4444"><title>2026-10-15T01:14:01Z: 0</title></circle>
-<circle cx="360.92" cy="530.00" r="3" fill="#ef4444"><title>2026-10-15T04:07:12Z: 0</title></circle>
-<circle cx="372.57" cy="530.00" r="3" fill="#ef4444"><title>2026-10-15T15:50:28Z: 0</title></circle>
-<circle cx="461.13" cy="530.00" r="3" fill="#ef4444"><title>2026-10-19T08:55:25Z: 0</title></circle>
-<circle cx="619.14" cy="529.11" r="3" fill="#ef4444"><title>2026-10-25T23:52:32Z: 7</title></circle>
-<circle cx="620.93" cy="528.86" r="3" fill="#ef4444"><title>2026-10-26T01:40:39Z: 9</title></circle>
-<circle cx="625.76" cy="529.24" r="3" fill="#ef4444"><title>2026-10-26T06:32:22Z: 6</title></circle>
-<circle cx="628.18" cy="528.98" r="3" fill="#ef4444"><title>2026-10-26T08:58:04Z: 8</title></circle>
-<circle cx="631.51" cy="529.36" r="3" fill="#ef4444"><title>2026-10-26T12:19:08Z: 5</title></circle>
-<circle cx="637.26" cy="530.00" r="3" fill="#ef4444"><title>2026-10-26T18:06:40Z: 0</title></circle>
-<circle cx="643.19" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T00:04:04Z: 0</title></circle>
-<circle cx="645.99" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T02:53:17Z: 0</title></circle>
-<circle cx="647.80" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T04:42:31Z: 0</title></circle>
-<circle cx="649.69" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T06:36:41Z: 0</title></circle>
-<circle cx="681.89" cy="530.00" r="3" fill="#ef4444"><title>2026-10-28T15:00:10Z: 0</title></circle>
-<circle cx="685.22" cy="529.87" r="3" fill="#ef4444"><title>2026-10-28T18:20:49Z: 1</title></circle>
-<circle cx="762.02" cy="529.75" r="3" fill="#ef4444"><title>2026-10-31T23:36:34Z: 2</title></circle>
-<circle cx="763.51" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T01:06:40Z: 0</title></circle>
-<circle cx="764.68" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T02:17:11Z: 0</title></circle>
-<circle cx="766.11" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T03:43:19Z: 0</title></circle>
-<circle cx="769.15" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T06:46:49Z: 0</title></circle>
-<circle cx="779.01" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T16:41:43Z: 0</title></circle>
-<circle cx="797.41" cy="530.00" r="3" fill="#ef4444"><title>2026-11-02T11:12:27Z: 0</title></circle>
-<circle cx="964.80" cy="530.00" r="3" fill="#ef4444"><title>2026-11-09T11:35:34Z: 0</title></circle>
-<circle cx="1131.60" cy="530.00" r="3" fill="#ef4444"><title>2026-11-16T11:23:12Z: 0</title></circle>
-<circle cx="1300.00" cy="530.00" r="3" fill="#ef4444"><title>2026-11-23T12:47:19Z: 0</title></circle>
+<circle cx="90.97" cy="530.00" r="3" fill="#ef4444"><title>2026-10-03T23:35:28Z: 0</title></circle>
+<circle cx="94.39" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T03:58:44Z: 0</title></circle>
+<circle cx="95.60" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T05:32:01Z: 0</title></circle>
+<circle cx="107.14" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T20:19:36Z: 0</title></circle>
+<circle cx="108.17" cy="530.00" r="3" fill="#ef4444"><title>2026-10-04T21:39:01Z: 0</title></circle>
+<circle cx="114.94" cy="530.00" r="3" fill="#ef4444"><title>2026-10-05T06:19:17Z: 0</title></circle>
+<circle cx="118.19" cy="530.00" r="3" fill="#ef4444"><title>2026-10-05T10:29:14Z: 0</title></circle>
+<circle cx="149.48" cy="530.00" r="3" fill="#ef4444"><title>2026-10-07T02:35:55Z: 0</title></circle>
+<circle cx="249.55" cy="530.00" r="3" fill="#ef4444"><title>2026-10-12T10:53:06Z: 0</title></circle>
+<circle cx="262.67" cy="530.00" r="3" fill="#ef4444"><title>2026-10-13T03:42:00Z: 0</title></circle>
+<circle cx="281.85" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T04:17:37Z: 0</title></circle>
+<circle cx="282.94" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T05:41:25Z: 0</title></circle>
+<circle cx="283.60" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T06:32:00Z: 0</title></circle>
+<circle cx="293.47" cy="530.00" r="3" fill="#ef4444"><title>2026-10-14T19:11:29Z: 0</title></circle>
+<circle cx="298.19" cy="530.00" r="3" fill="#ef4444"><title>2026-10-15T01:14:01Z: 0</title></circle>
+<circle cx="300.44" cy="530.00" r="3" fill="#ef4444"><title>2026-10-15T04:07:12Z: 0</title></circle>
+<circle cx="309.58" cy="530.00" r="3" fill="#ef4444"><title>2026-10-15T15:50:28Z: 0</title></circle>
+<circle cx="379.07" cy="530.00" r="3" fill="#ef4444"><title>2026-10-19T08:55:25Z: 0</title></circle>
+<circle cx="503.06" cy="529.11" r="3" fill="#ef4444"><title>2026-10-25T23:52:32Z: 7</title></circle>
+<circle cx="504.47" cy="528.86" r="3" fill="#ef4444"><title>2026-10-26T01:40:39Z: 9</title></circle>
+<circle cx="508.26" cy="529.24" r="3" fill="#ef4444"><title>2026-10-26T06:32:22Z: 6</title></circle>
+<circle cx="510.15" cy="528.98" r="3" fill="#ef4444"><title>2026-10-26T08:58:04Z: 8</title></circle>
+<circle cx="512.77" cy="529.36" r="3" fill="#ef4444"><title>2026-10-26T12:19:08Z: 5</title></circle>
+<circle cx="517.29" cy="530.00" r="3" fill="#ef4444"><title>2026-10-26T18:06:40Z: 0</title></circle>
+<circle cx="521.93" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T00:04:04Z: 0</title></circle>
+<circle cx="524.13" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T02:53:17Z: 0</title></circle>
+<circle cx="525.55" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T04:42:31Z: 0</title></circle>
+<circle cx="527.04" cy="530.00" r="3" fill="#ef4444"><title>2026-10-27T06:36:41Z: 0</title></circle>
+<circle cx="552.31" cy="530.00" r="3" fill="#ef4444"><title>2026-10-28T15:00:10Z: 0</title></circle>
+<circle cx="554.91" cy="529.87" r="3" fill="#ef4444"><title>2026-10-28T18:20:49Z: 1</title></circle>
+<circle cx="615.18" cy="529.75" r="3" fill="#ef4444"><title>2026-10-31T23:36:34Z: 2</title></circle>
+<circle cx="616.35" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T01:06:40Z: 0</title></circle>
+<circle cx="617.27" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T02:17:11Z: 0</title></circle>
+<circle cx="618.39" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T03:43:19Z: 0</title></circle>
+<circle cx="620.78" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T06:46:49Z: 0</title></circle>
+<circle cx="628.51" cy="530.00" r="3" fill="#ef4444"><title>2026-11-01T16:41:43Z: 0</title></circle>
+<circle cx="642.95" cy="530.00" r="3" fill="#ef4444"><title>2026-11-02T11:12:27Z: 0</title></circle>
+<circle cx="774.30" cy="530.00" r="3" fill="#ef4444"><title>2026-11-09T11:35:34Z: 0</title></circle>
+<circle cx="905.19" cy="530.00" r="3" fill="#ef4444"><title>2026-11-16T11:23:12Z: 0</title></circle>
+<circle cx="1037.34" cy="530.00" r="3" fill="#ef4444"><title>2026-11-23T12:47:19Z: 0</title></circle>
+<circle cx="1300.00" cy="529.75" r="3" fill="#ef4444"><title>2026-12-07T13:30:34Z: 2</title></circle>
 <text x="520.00" y="115.00" font-size="16" fill="#e89200">Error</text>
-<polyline points="80.00,530.00 93.98,530.00 98.34,530.00 99.88,530.00 114.59,530.00 115.91,530.00 124.53,530.00 128.67,530.00 168.54,530.00 296.07,530.00 312.78,530.00 337.23,530.00 338.62,530.00 339.46,530.00 352.04,530.00 358.05,530.00 360.92,530.00 372.57,530.00 461.13,530.00 619.14,530.00 620.93,530.00 625.76,530.00 628.18,530.00 631.51,530.00 637.26,530.00 643.19,530.00 645.99,530.00 647.80,530.00 649.69,530.00 681.89,530.00 685.22,530.00 762.02,530.00 763.51,530.00 764.68,530.00 766.11,530.00 769.15,530.00 779.01,530.00 797.41,530.00 964.80,530.00 1131.60,530.00 1300.00,530.00" fill="none" stroke="#e89200" stroke-width="2.3"/>
+<polyline points="80.00,530.00 90.97,530.00 94.39,530.00 95.60,530.00 107.14,530.00 108.17,530.00 114.94,530.00 118.19,530.00 149.48,530.00 249.55,530.00 262.67,530.00 281.85,530.00 282.94,530.00 283.60,530.00 293.47,530.00 298.19,530.00 300.44,530.00 309.58,530.00 379.07,530.00 503.06,530.00 504.47,530.00 508.26,530.00 510.15,530.00 512.77,530.00 517.29,530.00 521.93,530.00 524.13,530.00 525.55,530.00 527.04,530.00 552.31,530.00 554.91,530.00 615.18,530.00 616.35,530.00 617.27,530.00 618.39,530.00 620.78,530.00 628.51,530.00 642.95,530.00 774.30,530.00 905.19,530.00 1037.34,530.00 1300.00,530.00" fill="none" stroke="#e89200" stroke-width="2.3"/>
 <circle cx="80.00" cy="530.00" r="3" fill="#e89200"><title>2026-10-03T09:31:53Z: 0</title></circle>
-<circle cx="93.98" cy="530.00" r="3" fill="#e89200"><title>2026-10-03T23:35:28Z: 0</title></circle>
-<circle cx="98.34" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T03:58:44Z: 0</title></circle>
-<circle cx="99.88" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T05:32:01Z: 0</title></circle>
-<circle cx="114.59" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T20:19:36Z: 0</title></circle>
-<circle cx="115.91" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T21:39:01Z: 0</title></circle>
-<circle cx="124.53" cy="530.00" r="3" fill="#e89200"><title>2026-10-05T06:19:17Z: 0</title></circle>
-<circle cx="128.67" cy="530.00" r="3" fill="#e89200"><title>2026-10-05T10:29:14Z: 0</title></circle>
-<circle cx="168.54" cy="530.00" r="3" fill="#e89200"><title>2026-10-07T02:35:55Z: 0</title></circle>
-<circle cx="296.07" cy="530.00" r="3" fill="#e89200"><title>2026-10-12T10:53:06Z: 0</title></circle>
-<circle cx="312.78" cy="530.00" r="3" fill="#e89200"><title>2026-10-13T03:42:00Z: 0</title></circle>
-<circle cx="337.23" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T04:17:37Z: 0</title></circle>
-<circle cx="338.62" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T05:41:25Z: 0</title></circle>
-<circle cx="339.46" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T06:32:00Z: 0</title></circle>
-<circle cx="352.04" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T19:11:29Z: 0</title></circle>
-<circle cx="358.05" cy="530.00" r="3" fill="#e89200"><title>2026-10-15T01:14:01Z: 0</title></circle>
-<circle cx="360.92" cy="530.00" r="3" fill="#e89200"><title>2026-10-15T04:07:12Z: 0</title></circle>
-<circle cx="372.57" cy="530.00" r="3" fill="#e89200"><title>2026-10-15T15:50:28Z: 0</title></circle>
-<circle cx="461.13" cy="530.00" r="3" fill="#e89200"><title>2026-10-19T08:55:25Z: 0</title></circle>
-<circle cx="619.14" cy="530.00" r="3" fill="#e89200"><title>2026-10-25T23:52:32Z: 0</title></circle>
-<circle cx="620.93" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T01:40:39Z: 0</title></circle>
-<circle cx="625.76" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T06:32:22Z: 0</title></circle>
-<circle cx="628.18" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T08:58:04Z: 0</title></circle>
-<circle cx="631.51" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T12:19:08Z: 0</title></circle>
-<circle cx="637.26" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T18:06:40Z: 0</title></circle>
-<circle cx="643.19" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T00:04:04Z: 0</title></circle>
-<circle cx="645.99" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T02:53:17Z: 0</title></circle>
-<circle cx="647.80" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T04:42:31Z: 0</title></circle>
-<circle cx="649.69" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T06:36:41Z: 0</title></circle>
-<circle cx="681.89" cy="530.00" r="3" fill="#e89200"><title>2026-10-28T15:00:10Z: 0</title></circle>
-<circle cx="685.22" cy="530.00" r="3" fill="#e89200"><title>2026-10-28T18:20:49Z: 0</title></circle>
-<circle cx="762.02" cy="530.00" r="3" fill="#e89200"><title>2026-10-31T23:36:34Z: 0</title></circle>
-<circle cx="763.51" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T01:06:40Z: 0</title></circle>
-<circle cx="764.68" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T02:17:11Z: 0</title></circle>
-<circle cx="766.11" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T03:43:19Z: 0</title></circle>
-<circle cx="769.15" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T06:46:49Z: 0</title></circle>
-<circle cx="779.01" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T16:41:43Z: 0</title></circle>
-<circle cx="797.41" cy="530.00" r="3" fill="#e89200"><title>2026-11-02T11:12:27Z: 0</title></circle>
-<circle cx="964.80" cy="530.00" r="3" fill="#e89200"><title>2026-11-09T11:35:34Z: 0</title></circle>
-<circle cx="1131.60" cy="530.00" r="3" fill="#e89200"><title>2026-11-16T11:23:12Z: 0</title></circle>
-<circle cx="1300.00" cy="530.00" r="3" fill="#e89200"><title>2026-11-23T12:47:19Z: 0</title></circle>
+<circle cx="90.97" cy="530.00" r="3" fill="#e89200"><title>2026-10-03T23:35:28Z: 0</title></circle>
+<circle cx="94.39" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T03:58:44Z: 0</title></circle>
+<circle cx="95.60" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T05:32:01Z: 0</title></circle>
+<circle cx="107.14" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T20:19:36Z: 0</title></circle>
+<circle cx="108.17" cy="530.00" r="3" fill="#e89200"><title>2026-10-04T21:39:01Z: 0</title></circle>
+<circle cx="114.94" cy="530.00" r="3" fill="#e89200"><title>2026-10-05T06:19:17Z: 0</title></circle>
+<circle cx="118.19" cy="530.00" r="3" fill="#e89200"><title>2026-10-05T10:29:14Z: 0</title></circle>
+<circle cx="149.48" cy="530.00" r="3" fill="#e89200"><title>2026-10-07T02:35:55Z: 0</title></circle>
+<circle cx="249.55" cy="530.00" r="3" fill="#e89200"><title>2026-10-12T10:53:06Z: 0</title></circle>
+<circle cx="262.67" cy="530.00" r="3" fill="#e89200"><title>2026-10-13T03:42:00Z: 0</title></circle>
+<circle cx="281.85" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T04:17:37Z: 0</title></circle>
+<circle cx="282.94" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T05:41:25Z: 0</title></circle>
+<circle cx="283.60" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T06:32:00Z: 0</title></circle>
+<circle cx="293.47" cy="530.00" r="3" fill="#e89200"><title>2026-10-14T19:11:29Z: 0</title></circle>
+<circle cx="298.19" cy="530.00" r="3" fill="#e89200"><title>2026-10-15T01:14:01Z: 0</title></circle>
+<circle cx="300.44" cy="530.00" r="3" fill="#e89200"><title>2026-10-15T04:07:12Z: 0</title></circle>
+<circle cx="309.58" cy="530.00" r="3" fill="#e89200"><title>2026-10-15T15:50:28Z: 0</title></circle>
+<circle cx="379.07" cy="530.00" r="3" fill="#e89200"><title>2026-10-19T08:55:25Z: 0</title></circle>
+<circle cx="503.06" cy="530.00" r="3" fill="#e89200"><title>2026-10-25T23:52:32Z: 0</title></circle>
+<circle cx="504.47" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T01:40:39Z: 0</title></circle>
+<circle cx="508.26" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T06:32:22Z: 0</title></circle>
+<circle cx="510.15" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T08:58:04Z: 0</title></circle>
+<circle cx="512.77" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T12:19:08Z: 0</title></circle>
+<circle cx="517.29" cy="530.00" r="3" fill="#e89200"><title>2026-10-26T18:06:40Z: 0</title></circle>
+<circle cx="521.93" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T00:04:04Z: 0</title></circle>
+<circle cx="524.13" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T02:53:17Z: 0</title></circle>
+<circle cx="525.55" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T04:42:31Z: 0</title></circle>
+<circle cx="527.04" cy="530.00" r="3" fill="#e89200"><title>2026-10-27T06:36:41Z: 0</title></circle>
+<circle cx="552.31" cy="530.00" r="3" fill="#e89200"><title>2026-10-28T15:00:10Z: 0</title></circle>
+<circle cx="554.91" cy="530.00" r="3" fill="#e89200"><title>2026-10-28T18:20:49Z: 0</title></circle>
+<circle cx="615.18" cy="530.00" r="3" fill="#e89200"><title>2026-10-31T23:36:34Z: 0</title></circle>
+<circle cx="616.35" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T01:06:40Z: 0</title></circle>
+<circle cx="617.27" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T02:17:11Z: 0</title></circle>
+<circle cx="618.39" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T03:43:19Z: 0</title></circle>
+<circle cx="620.78" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T06:46:49Z: 0</title></circle>
+<circle cx="628.51" cy="530.00" r="3" fill="#e89200"><title>2026-11-01T16:41:43Z: 0</title></circle>
+<circle cx="642.95" cy="530.00" r="3" fill="#e89200"><title>2026-11-02T11:12:27Z: 0</title></circle>
+<circle cx="774.30" cy="530.00" r="3" fill="#e89200"><title>2026-11-09T11:35:34Z: 0</title></circle>
+<circle cx="905.19" cy="530.00" r="3" fill="#e89200"><title>2026-11-16T11:23:12Z: 0</title></circle>
+<circle cx="1037.34" cy="530.00" r="3" fill="#e89200"><title>2026-11-23T12:47:19Z: 0</title></circle>
+<circle cx="1300.00" cy="530.00" r="3" fill="#e89200"><title>2026-12-07T13:30:34Z: 0</title></circle>
 <text x="670.00" y="115.00" font-size="16" fill="#8b5cf6">Skip</text>
-<polyline points="80.00,528.73 93.98,527.58 98.34,527.58 99.88,527.58 114.59,527.58 115.91,527.58 124.53,527.46 128.67,527.46 168.54,527.46 296.07,527.46 312.78,527.46 337.23,527.46 338.62,527.46 339.46,527.46 352.04,527.46 358.05,527.46 360.92,527.46 372.57,527.46 461.13,527.46 619.14,527.46 620.93,527.46 625.76,527.46 628.18,527.46 631.51,527.46 637.26,527.46 643.19,527.46 645.99,527.46 647.80,527.46 649.69,527.46 681.89,527.46 685.22,527.46 762.02,527.84 763.51,527.84 764.68,527.84 766.11,527.84 769.15,527.84 779.01,527.84 797.41,527.84 964.80,527.84 1131.60,527.84 1300.00,527.84" fill="none" stroke="#8b5cf6" stroke-width="2.3"/>
+<polyline points="80.00,528.73 90.97,527.58 94.39,527.58 95.60,527.58 107.14,527.58 108.17,527.58 114.94,527.46 118.19,527.46 149.48,527.46 249.55,527.46 262.67,527.46 281.85,527.46 282.94,527.46 283.60,527.46 293.47,527.46 298.19,527.46 300.44,527.46 309.58,527.46 379.07,527.46 503.06,527.46 504.47,527.46 508.26,527.46 510.15,527.46 512.77,527.46 517.29,527.46 521.93,527.46 524.13,527.46 525.55,527.46 527.04,527.46 552.31,527.46 554.91,527.46 615.18,527.84 616.35,527.84 617.27,527.84 618.39,527.84 620.78,527.84 628.51,527.84 642.95,527.84 774.30,527.84 905.19,527.84 1037.34,527.84 1300.00,527.84" fill="none" stroke="#8b5cf6" stroke-width="2.3"/>
 <circle cx="80.00" cy="528.73" r="3" fill="#8b5cf6"><title>2026-10-03T09:31:53Z: 10</title></circle>
-<circle cx="93.98" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-03T23:35:28Z: 19</title></circle>
-<circle cx="98.34" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T03:58:44Z: 19</title></circle>
-<circle cx="99.88" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T05:32:01Z: 19</title></circle>
-<circle cx="114.59" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T20:19:36Z: 19</title></circle>
-<circle cx="115.91" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T21:39:01Z: 19</title></circle>
-<circle cx="124.53" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-05T06:19:17Z: 20</title></circle>
-<circle cx="128.67" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-05T10:29:14Z: 20</title></circle>
-<circle cx="168.54" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-07T02:35:55Z: 20</title></circle>
-<circle cx="296.07" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-12T10:53:06Z: 20</title></circle>
-<circle cx="312.78" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-13T03:42:00Z: 20</title></circle>
-<circle cx="337.23" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T04:17:37Z: 20</title></circle>
-<circle cx="338.62" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T05:41:25Z: 20</title></circle>
-<circle cx="339.46" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T06:32:00Z: 20</title></circle>
-<circle cx="352.04" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T19:11:29Z: 20</title></circle>
-<circle cx="358.05" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-15T01:14:01Z: 20</title></circle>
-<circle cx="360.92" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-15T04:07:12Z: 20</title></circle>
-<circle cx="372.57" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-15T15:50:28Z: 20</title></circle>
-<circle cx="461.13" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-19T08:55:25Z: 20</title></circle>
-<circle cx="619.14" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-25T23:52:32Z: 20</title></circle>
-<circle cx="620.93" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T01:40:39Z: 20</title></circle>
-<circle cx="625.76" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T06:32:22Z: 20</title></circle>
-<circle cx="628.18" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T08:58:04Z: 20</title></circle>
-<circle cx="631.51" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T12:19:08Z: 20</title></circle>
-<circle cx="637.26" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T18:06:40Z: 20</title></circle>
-<circle cx="643.19" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T00:04:04Z: 20</title></circle>
-<circle cx="645.99" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T02:53:17Z: 20</title></circle>
-<circle cx="647.80" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T04:42:31Z: 20</title></circle>
-<circle cx="649.69" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T06:36:41Z: 20</title></circle>
-<circle cx="681.89" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-28T15:00:10Z: 20</title></circle>
-<circle cx="685.22" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-28T18:20:49Z: 20</title></circle>
-<circle cx="762.02" cy="527.84" r="3" fill="#8b5cf6"><title>2026-10-31T23:36:34Z: 17</title></circle>
-<circle cx="763.51" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T01:06:40Z: 17</title></circle>
-<circle cx="764.68" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T02:17:11Z: 17</title></circle>
-<circle cx="766.11" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T03:43:19Z: 17</title></circle>
-<circle cx="769.15" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T06:46:49Z: 17</title></circle>
-<circle cx="779.01" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T16:41:43Z: 17</title></circle>
-<circle cx="797.41" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-02T11:12:27Z: 17</title></circle>
-<circle cx="964.80" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-09T11:35:34Z: 17</title></circle>
-<circle cx="1131.60" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-16T11:23:12Z: 17</title></circle>
-<circle cx="1300.00" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-23T12:47:19Z: 17</title></circle>
-<text x="35.00" y="620.00" font-size="13" fill="#64748b">LATEST RUN HAS NO TEST COUNTS — see its CI log. Earlier points are historical evidence.</text>
+<circle cx="90.97" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-03T23:35:28Z: 19</title></circle>
+<circle cx="94.39" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T03:58:44Z: 19</title></circle>
+<circle cx="95.60" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T05:32:01Z: 19</title></circle>
+<circle cx="107.14" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T20:19:36Z: 19</title></circle>
+<circle cx="108.17" cy="527.58" r="3" fill="#8b5cf6"><title>2026-10-04T21:39:01Z: 19</title></circle>
+<circle cx="114.94" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-05T06:19:17Z: 20</title></circle>
+<circle cx="118.19" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-05T10:29:14Z: 20</title></circle>
+<circle cx="149.48" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-07T02:35:55Z: 20</title></circle>
+<circle cx="249.55" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-12T10:53:06Z: 20</title></circle>
+<circle cx="262.67" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-13T03:42:00Z: 20</title></circle>
+<circle cx="281.85" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T04:17:37Z: 20</title></circle>
+<circle cx="282.94" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T05:41:25Z: 20</title></circle>
+<circle cx="283.60" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T06:32:00Z: 20</title></circle>
+<circle cx="293.47" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-14T19:11:29Z: 20</title></circle>
+<circle cx="298.19" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-15T01:14:01Z: 20</title></circle>
+<circle cx="300.44" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-15T04:07:12Z: 20</title></circle>
+<circle cx="309.58" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-15T15:50:28Z: 20</title></circle>
+<circle cx="379.07" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-19T08:55:25Z: 20</title></circle>
+<circle cx="503.06" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-25T23:52:32Z: 20</title></circle>
+<circle cx="504.47" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T01:40:39Z: 20</title></circle>
+<circle cx="508.26" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T06:32:22Z: 20</title></circle>
+<circle cx="510.15" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T08:58:04Z: 20</title></circle>
+<circle cx="512.77" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T12:19:08Z: 20</title></circle>
+<circle cx="517.29" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-26T18:06:40Z: 20</title></circle>
+<circle cx="521.93" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T00:04:04Z: 20</title></circle>
+<circle cx="524.13" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T02:53:17Z: 20</title></circle>
+<circle cx="525.55" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T04:42:31Z: 20</title></circle>
+<circle cx="527.04" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-27T06:36:41Z: 20</title></circle>
+<circle cx="552.31" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-28T15:00:10Z: 20</title></circle>
+<circle cx="554.91" cy="527.46" r="3" fill="#8b5cf6"><title>2026-10-28T18:20:49Z: 20</title></circle>
+<circle cx="615.18" cy="527.84" r="3" fill="#8b5cf6"><title>2026-10-31T23:36:34Z: 17</title></circle>
+<circle cx="616.35" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T01:06:40Z: 17</title></circle>
+<circle cx="617.27" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T02:17:11Z: 17</title></circle>
+<circle cx="618.39" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T03:43:19Z: 17</title></circle>
+<circle cx="620.78" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T06:46:49Z: 17</title></circle>
+<circle cx="628.51" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-01T16:41:43Z: 17</title></circle>
+<circle cx="642.95" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-02T11:12:27Z: 17</title></circle>
+<circle cx="774.30" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-09T11:35:34Z: 17</title></circle>
+<circle cx="905.19" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-16T11:23:12Z: 17</title></circle>
+<circle cx="1037.34" cy="527.84" r="3" fill="#8b5cf6"><title>2026-11-23T12:47:19Z: 17</title></circle>
+<circle cx="1300.00" cy="527.84" r="3" fill="#8b5cf6"><title>2026-12-07T13:30:34Z: 17</title></circle>
+<text x="35.00" y="620.00" font-size="13" fill="#64748b">Dotted lines: failed&#x2F;incomplete workspace command. Error = announced tests without a terminal result.</text>
 </g>
 </svg>
