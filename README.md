@@ -26,7 +26,7 @@ Latest Cargo run: [2026-12-07T13:30:34Z · run 47831313727 / attempt 1](https://
 
 ### TLA+ models and Rust trace replays
 
-[2026-11-30T14:09:31Z · run 46435832718 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/46435832718) · commit `af2eeeb4818f` · **success**
+[2026-12-07T13:57:37Z · run 47836279219 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/47836279219) · commit `af2eeeb4818f` · **success**
 
 ![TLA+ Rust replay results](docs/reports/tla-history.svg)
 
