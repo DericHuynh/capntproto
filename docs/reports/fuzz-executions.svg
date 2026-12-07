@@ -7,37 +7,37 @@
 <text x="35.00" y="122.00" font-size="20" fill="#1e293b">libFuzzer + ASan</text>
 <text x="35.00" y="153.00" font-size="13" fill="#334155">libFuzzer &#x2F; capnp_framing</text>
 <rect x="600.00" y="138.00" width="600.00" height="23" fill="#0868d4"/>
-<text x="1206.00" y="155.00" font-size="13" fill="#334155">16384</text>
+<text x="1206.00" y="155.00" font-size="13" fill="#334155">16491</text>
 <text x="35.00" y="195.00" font-size="13" fill="#334155">libFuzzer &#x2F; capnp_pointers</text>
-<rect x="600.00" y="180.00" width="600.00" height="23" fill="#00ac7b"/>
-<text x="1206.00" y="197.00" font-size="13" fill="#334155">16384</text>
+<rect x="600.00" y="180.00" width="596.11" height="23" fill="#00ac7b"/>
+<text x="1202.11" y="197.00" font-size="13" fill="#334155">16384</text>
 <text x="35.00" y="237.00" font-size="13" fill="#334155">libFuzzer &#x2F; capnp_schema</text>
-<rect x="600.00" y="222.00" width="600.00" height="23" fill="#ef4444"/>
-<text x="1206.00" y="239.00" font-size="13" fill="#334155">16384</text>
+<rect x="600.00" y="222.00" width="596.11" height="23" fill="#ef4444"/>
+<text x="1202.11" y="239.00" font-size="13" fill="#334155">16384</text>
 <text x="35.00" y="279.00" font-size="13" fill="#334155">libFuzzer &#x2F; native_packet</text>
-<rect x="600.00" y="264.00" width="37.50" height="23" fill="#e89200"/>
-<text x="643.50" y="281.00" font-size="13" fill="#334155">1024</text>
+<rect x="600.00" y="264.00" width="37.26" height="23" fill="#e89200"/>
+<text x="643.26" y="281.00" font-size="13" fill="#334155">1024</text>
 <text x="35.00" y="321.00" font-size="13" fill="#334155">libFuzzer &#x2F; native_stream</text>
-<rect x="600.00" y="306.00" width="37.50" height="23" fill="#8b5cf6"/>
-<text x="643.50" y="323.00" font-size="13" fill="#334155">1024</text>
+<rect x="600.00" y="306.00" width="37.26" height="23" fill="#8b5cf6"/>
+<text x="643.26" y="323.00" font-size="13" fill="#334155">1024</text>
 <text x="35.00" y="363.00" font-size="13" fill="#334155">libFuzzer &#x2F; rpc_lifecycle</text>
-<rect x="600.00" y="348.00" width="600.00" height="23" fill="#0868d4"/>
-<text x="1206.00" y="365.00" font-size="13" fill="#334155">16384</text>
+<rect x="600.00" y="348.00" width="596.11" height="23" fill="#0868d4"/>
+<text x="1202.11" y="365.00" font-size="13" fill="#334155">16384</text>
 <text x="600.00" y="410.00" font-size="13" fill="#64748b">Executions</text>
 <text x="35.00" y="474.00" font-size="20" fill="#1e293b">AFL++ + RPC IJON</text>
 <text x="35.00" y="505.00" font-size="13" fill="#334155">AFL++ &#x2F; capnp_framing</text>
-<rect x="600.00" y="490.00" width="301.37" height="23" fill="#0868d4"/>
-<text x="907.37" y="507.00" font-size="13" fill="#334155">1592159</text>
+<rect x="600.00" y="490.00" width="259.41" height="23" fill="#0868d4"/>
+<text x="865.41" y="507.00" font-size="13" fill="#334155">809788</text>
 <text x="35.00" y="547.00" font-size="13" fill="#334155">AFL++ &#x2F; capnp_pointers</text>
 <rect x="600.00" y="532.00" width="600.00" height="23" fill="#00ac7b"/>
-<text x="1206.00" y="549.00" font-size="13" fill="#334155">3169814</text>
+<text x="1206.00" y="549.00" font-size="13" fill="#334155">1872991</text>
 <text x="35.00" y="589.00" font-size="13" fill="#334155">AFL++ &#x2F; capnp_schema</text>
-<rect x="600.00" y="574.00" width="288.00" height="23" fill="#ef4444"/>
-<text x="894.00" y="591.00" font-size="13" fill="#334155">1521490</text>
+<rect x="600.00" y="574.00" width="228.89" height="23" fill="#ef4444"/>
+<text x="834.89" y="591.00" font-size="13" fill="#334155">714518</text>
 <text x="35.00" y="631.00" font-size="13" fill="#334155">AFL++ &#x2F; rpc_lifecycle</text>
-<rect x="600.00" y="616.00" width="29.14" height="23" fill="#e89200"/>
-<text x="635.14" y="633.00" font-size="13" fill="#334155">153960</text>
+<rect x="600.00" y="616.00" width="30.60" height="23" fill="#e89200"/>
+<text x="636.60" y="633.00" font-size="13" fill="#334155">95508</text>
 <text x="600.00" y="678.00" font-size="13" fill="#64748b">Executions</text>
-<text x="35.00" y="742.00" font-size="13" fill="#64748b">Measured 2026-11-30T14:21:14Z | commit af2eeeb4818f</text>
+<text x="35.00" y="742.00" font-size="13" fill="#64748b">Measured 2026-12-07T14:08:26Z | commit af2eeeb4818f</text>
 </g>
 </svg>
