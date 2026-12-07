@@ -60,23 +60,9 @@ AFL++ guides the RPC lifecycle oracle with IJON state and progress annotations. 
 
 ### LLVM coverage
 
-Latest coverage run: [2026-11-30T13:58:11Z · run 46433822370 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/46433822370) · commit `af2eeeb4818f` · **success**
+Latest coverage run: [2026-12-07T13:49:25Z · run 47834769288 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/47834769288) · commit `af2eeeb4818f` · **failure**
 
-![LLVM lines&#58; current versus reviewed baseline](docs/reports/coverage-lines.svg)
-
-Gray&#58; reviewed baseline&#46; Blue&#58; current run&#46; N&#47;A&#58; no mapped counters&#59; never treated as 0&#37; or 100&#37;&#46;
-
-![LLVM regions&#58; current versus reviewed baseline](docs/reports/coverage-regions.svg)
-
-Gray&#58; reviewed baseline&#46; Blue&#58; current run&#46; N&#47;A&#58; no mapped counters&#59; never treated as 0&#37; or 100&#37;&#46;
-
-![LLVM functions&#58; current versus reviewed baseline](docs/reports/coverage-functions.svg)
-
-Gray&#58; reviewed baseline&#46; Blue&#58; current run&#46; N&#47;A&#58; no mapped counters&#59; never treated as 0&#37; or 100&#37;&#46;
-
-![LLVM branches&#58; current versus reviewed baseline](docs/reports/coverage-branches.svg)
-
-Gray&#58; reviewed baseline&#46; Blue&#58; current run&#46; N&#47;A&#58; no mapped counters&#59; never treated as 0&#37; or 100&#37;&#46;
+No validated coverage/baseline comparison is available for the latest run. Missing or unmapped counters are never presented as 100% coverage.
 
 ### Linux loopback benchmark comparisons
 
