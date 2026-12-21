@@ -7,103 +7,103 @@
 <text x="35.00" y="122.00" font-size="20" fill="#1e293b">Generated states</text>
 <text x="35.00" y="153.00" font-size="13" fill="#334155">CapnpRealtime</text>
 <rect x="600.00" y="138.00" width="600.00" height="23" fill="#0868d4"/>
-<text x="1206.00" y="155.00" font-size="13" fill="#334155">2278353</text>
+<text x="1206.00" y="155.00" font-size="13" fill="#334155">2278269</text>
 <text x="35.00" y="195.00" font-size="13" fill="#334155">RealtimeConfigBoundary</text>
-<rect x="600.00" y="180.00" width="8.48" height="23" fill="#00ac7b"/>
-<text x="614.48" y="197.00" font-size="13" fill="#334155">32218</text>
+<rect x="600.00" y="180.00" width="8.51" height="23" fill="#00ac7b"/>
+<text x="614.51" y="197.00" font-size="13" fill="#334155">32317</text>
 <text x="35.00" y="237.00" font-size="13" fill="#334155">RpcNativeProvisioning</text>
-<rect x="600.00" y="222.00" width="36.65" height="23" fill="#ef4444"/>
-<text x="642.65" y="239.00" font-size="13" fill="#334155">139188</text>
+<rect x="600.00" y="222.00" width="36.70" height="23" fill="#ef4444"/>
+<text x="642.70" y="239.00" font-size="13" fill="#334155">139337</text>
 <text x="35.00" y="279.00" font-size="13" fill="#334155">StructuralEquality</text>
-<rect x="600.00" y="264.00" width="5.24" height="23" fill="#e89200"/>
-<text x="611.24" y="281.00" font-size="13" fill="#334155">19906</text>
+<rect x="600.00" y="264.00" width="5.16" height="23" fill="#e89200"/>
+<text x="611.16" y="281.00" font-size="13" fill="#334155">19612</text>
 <text x="35.00" y="321.00" font-size="13" fill="#334155">RealtimeReceiptLifecycle</text>
-<rect x="600.00" y="306.00" width="11.37" height="23" fill="#8b5cf6"/>
-<text x="617.37" y="323.00" font-size="13" fill="#334155">43159</text>
+<rect x="600.00" y="306.00" width="11.42" height="23" fill="#8b5cf6"/>
+<text x="617.42" y="323.00" font-size="13" fill="#334155">43369</text>
 <text x="35.00" y="363.00" font-size="13" fill="#334155">DatagramReentry</text>
-<rect x="600.00" y="348.00" width="3.75" height="23" fill="#0868d4"/>
-<text x="609.75" y="365.00" font-size="13" fill="#334155">14227</text>
+<rect x="600.00" y="348.00" width="3.74" height="23" fill="#0868d4"/>
+<text x="609.74" y="365.00" font-size="13" fill="#334155">14219</text>
 <text x="35.00" y="405.00" font-size="13" fill="#334155">BulkConfigBoundary</text>
-<rect x="600.00" y="390.00" width="18.91" height="23" fill="#00ac7b"/>
-<text x="624.91" y="407.00" font-size="13" fill="#334155">71797</text>
+<rect x="600.00" y="390.00" width="18.88" height="23" fill="#00ac7b"/>
+<text x="624.88" y="407.00" font-size="13" fill="#334155">71689</text>
 <text x="35.00" y="447.00" font-size="13" fill="#334155">RpcFieldOwners</text>
 <rect x="600.00" y="432.00" width="6.81" height="23" fill="#ef4444"/>
-<text x="612.81" y="449.00" font-size="13" fill="#334155">25859</text>
+<text x="612.81" y="449.00" font-size="13" fill="#334155">25851</text>
 <text x="35.00" y="489.00" font-size="13" fill="#334155">GrantRevocation</text>
-<rect x="600.00" y="474.00" width="13.30" height="23" fill="#e89200"/>
-<text x="619.30" y="491.00" font-size="13" fill="#334155">50517</text>
+<rect x="600.00" y="474.00" width="13.31" height="23" fill="#e89200"/>
+<text x="619.31" y="491.00" font-size="13" fill="#334155">50536</text>
 <text x="35.00" y="531.00" font-size="13" fill="#334155">ShutdownWaiters</text>
-<rect x="600.00" y="516.00" width="13.12" height="23" fill="#8b5cf6"/>
-<text x="619.12" y="533.00" font-size="13" fill="#334155">49827</text>
+<rect x="600.00" y="516.00" width="13.13" height="23" fill="#8b5cf6"/>
+<text x="619.13" y="533.00" font-size="13" fill="#334155">49842</text>
 <text x="35.00" y="573.00" font-size="13" fill="#334155">RpcNativeArbitration</text>
-<rect x="600.00" y="558.00" width="6.11" height="23" fill="#0868d4"/>
-<text x="612.11" y="575.00" font-size="13" fill="#334155">23217</text>
+<rect x="600.00" y="558.00" width="6.03" height="23" fill="#0868d4"/>
+<text x="612.03" y="575.00" font-size="13" fill="#334155">22906</text>
 <text x="35.00" y="615.00" font-size="13" fill="#334155">RpcRealtimeReceiver</text>
-<rect x="600.00" y="600.00" width="9.13" height="23" fill="#00ac7b"/>
-<text x="615.13" y="617.00" font-size="13" fill="#334155">34658</text>
+<rect x="600.00" y="600.00" width="9.20" height="23" fill="#00ac7b"/>
+<text x="615.20" y="617.00" font-size="13" fill="#334155">34922</text>
 <text x="35.00" y="657.00" font-size="13" fill="#334155">CapnpConformance</text>
 <rect x="600.00" y="642.00" width="2.65" height="23" fill="#ef4444"/>
 <text x="608.65" y="659.00" font-size="13" fill="#334155">10067</text>
 <text x="35.00" y="699.00" font-size="13" fill="#334155">RouteShutdownCompletion</text>
 <rect x="600.00" y="684.00" width="4.65" height="23" fill="#e89200"/>
-<text x="610.65" y="701.00" font-size="13" fill="#334155">17660</text>
+<text x="610.65" y="701.00" font-size="13" fill="#334155">17650</text>
 <text x="35.00" y="741.00" font-size="13" fill="#334155">RpcPersistenceExpiry</text>
-<rect x="600.00" y="726.00" width="2.90" height="23" fill="#8b5cf6"/>
-<text x="608.90" y="743.00" font-size="13" fill="#334155">10994</text>
+<rect x="600.00" y="726.00" width="2.88" height="23" fill="#8b5cf6"/>
+<text x="608.88" y="743.00" font-size="13" fill="#334155">10947</text>
 <text x="35.00" y="783.00" font-size="13" fill="#334155">Other models</text>
-<rect x="600.00" y="768.00" width="77.42" height="23" fill="#0868d4"/>
-<text x="683.42" y="785.00" font-size="13" fill="#334155">293974</text>
+<rect x="600.00" y="768.00" width="77.13" height="23" fill="#0868d4"/>
+<text x="683.13" y="785.00" font-size="13" fill="#334155">292867</text>
 <text x="600.00" y="830.00" font-size="13" fill="#64748b">States</text>
 <text x="35.00" y="894.00" font-size="20" fill="#1e293b">Distinct states</text>
 <text x="35.00" y="925.00" font-size="13" fill="#334155">CapnpRealtime</text>
 <rect x="600.00" y="910.00" width="600.00" height="23" fill="#0868d4"/>
-<text x="1206.00" y="927.00" font-size="13" fill="#334155">365708</text>
+<text x="1206.00" y="927.00" font-size="13" fill="#334155">365661</text>
 <text x="35.00" y="967.00" font-size="13" fill="#334155">RealtimeConfigBoundary</text>
-<rect x="600.00" y="952.00" width="41.88" height="23" fill="#00ac7b"/>
-<text x="647.88" y="969.00" font-size="13" fill="#334155">25525</text>
+<rect x="600.00" y="952.00" width="42.05" height="23" fill="#00ac7b"/>
+<text x="648.05" y="969.00" font-size="13" fill="#334155">25624</text>
 <text x="35.00" y="1009.00" font-size="13" fill="#334155">RpcNativeProvisioning</text>
-<rect x="600.00" y="994.00" width="41.54" height="23" fill="#ef4444"/>
-<text x="647.54" y="1011.00" font-size="13" fill="#334155">25320</text>
+<rect x="600.00" y="994.00" width="41.70" height="23" fill="#ef4444"/>
+<text x="647.70" y="1011.00" font-size="13" fill="#334155">25411</text>
 <text x="35.00" y="1051.00" font-size="13" fill="#334155">StructuralEquality</text>
-<rect x="600.00" y="1036.00" width="32.66" height="23" fill="#e89200"/>
-<text x="638.66" y="1053.00" font-size="13" fill="#334155">19906</text>
+<rect x="600.00" y="1036.00" width="32.18" height="23" fill="#e89200"/>
+<text x="638.18" y="1053.00" font-size="13" fill="#334155">19612</text>
 <text x="35.00" y="1093.00" font-size="13" fill="#334155">RealtimeReceiptLifecycle</text>
-<rect x="600.00" y="1078.00" width="22.70" height="23" fill="#8b5cf6"/>
-<text x="628.70" y="1095.00" font-size="13" fill="#334155">13835</text>
+<rect x="600.00" y="1078.00" width="22.96" height="23" fill="#8b5cf6"/>
+<text x="628.96" y="1095.00" font-size="13" fill="#334155">13993</text>
 <text x="35.00" y="1135.00" font-size="13" fill="#334155">DatagramReentry</text>
-<rect x="600.00" y="1120.00" width="21.32" height="23" fill="#0868d4"/>
-<text x="627.32" y="1137.00" font-size="13" fill="#334155">12992</text>
+<rect x="600.00" y="1120.00" width="21.31" height="23" fill="#0868d4"/>
+<text x="627.31" y="1137.00" font-size="13" fill="#334155">12986</text>
 <text x="35.00" y="1177.00" font-size="13" fill="#334155">BulkConfigBoundary</text>
-<rect x="600.00" y="1162.00" width="17.77" height="23" fill="#00ac7b"/>
-<text x="623.77" y="1179.00" font-size="13" fill="#334155">10834</text>
+<rect x="600.00" y="1162.00" width="17.78" height="23" fill="#00ac7b"/>
+<text x="623.78" y="1179.00" font-size="13" fill="#334155">10834</text>
 <text x="35.00" y="1219.00" font-size="13" fill="#334155">RpcFieldOwners</text>
-<rect x="600.00" y="1204.00" width="16.30" height="23" fill="#ef4444"/>
-<text x="622.30" y="1221.00" font-size="13" fill="#334155">9936</text>
+<rect x="600.00" y="1204.00" width="16.29" height="23" fill="#ef4444"/>
+<text x="622.29" y="1221.00" font-size="13" fill="#334155">9928</text>
 <text x="35.00" y="1261.00" font-size="13" fill="#334155">GrantRevocation</text>
-<rect x="600.00" y="1246.00" width="15.86" height="23" fill="#e89200"/>
-<text x="621.86" y="1263.00" font-size="13" fill="#334155">9665</text>
+<rect x="600.00" y="1246.00" width="15.89" height="23" fill="#e89200"/>
+<text x="621.89" y="1263.00" font-size="13" fill="#334155">9681</text>
 <text x="35.00" y="1303.00" font-size="13" fill="#334155">ShutdownWaiters</text>
-<rect x="600.00" y="1288.00" width="13.19" height="23" fill="#8b5cf6"/>
-<text x="619.19" y="1305.00" font-size="13" fill="#334155">8040</text>
+<rect x="600.00" y="1288.00" width="13.21" height="23" fill="#8b5cf6"/>
+<text x="619.21" y="1305.00" font-size="13" fill="#334155">8052</text>
 <text x="35.00" y="1345.00" font-size="13" fill="#334155">RpcNativeArbitration</text>
-<rect x="600.00" y="1330.00" width="12.37" height="23" fill="#0868d4"/>
-<text x="618.37" y="1347.00" font-size="13" fill="#334155">7539</text>
+<rect x="600.00" y="1330.00" width="12.16" height="23" fill="#0868d4"/>
+<text x="618.16" y="1347.00" font-size="13" fill="#334155">7411</text>
 <text x="35.00" y="1387.00" font-size="13" fill="#334155">RpcRealtimeReceiver</text>
-<rect x="600.00" y="1372.00" width="11.86" height="23" fill="#00ac7b"/>
-<text x="617.86" y="1389.00" font-size="13" fill="#334155">7231</text>
+<rect x="600.00" y="1372.00" width="12.00" height="23" fill="#00ac7b"/>
+<text x="618.00" y="1389.00" font-size="13" fill="#334155">7314</text>
 <text x="35.00" y="1429.00" font-size="13" fill="#334155">CapnpConformance</text>
-<rect x="600.00" y="1414.00" width="8.30" height="23" fill="#ef4444"/>
-<text x="614.30" y="1431.00" font-size="13" fill="#334155">5062</text>
+<rect x="600.00" y="1414.00" width="8.31" height="23" fill="#ef4444"/>
+<text x="614.31" y="1431.00" font-size="13" fill="#334155">5062</text>
 <text x="35.00" y="1471.00" font-size="13" fill="#334155">RouteShutdownCompletion</text>
 <rect x="600.00" y="1456.00" width="7.89" height="23" fill="#e89200"/>
 <text x="613.89" y="1473.00" font-size="13" fill="#334155">4809</text>
 <text x="35.00" y="1513.00" font-size="13" fill="#334155">RpcPersistenceExpiry</text>
-<rect x="600.00" y="1498.00" width="7.52" height="23" fill="#8b5cf6"/>
-<text x="613.52" y="1515.00" font-size="13" fill="#334155">4585</text>
+<rect x="600.00" y="1498.00" width="7.50" height="23" fill="#8b5cf6"/>
+<text x="613.50" y="1515.00" font-size="13" fill="#334155">4571</text>
 <text x="35.00" y="1555.00" font-size="13" fill="#334155">Other models</text>
-<rect x="600.00" y="1540.00" width="166.73" height="23" fill="#0868d4"/>
-<text x="772.73" y="1557.00" font-size="13" fill="#334155">101623</text>
+<rect x="600.00" y="1540.00" width="166.44" height="23" fill="#0868d4"/>
+<text x="772.44" y="1557.00" font-size="13" fill="#334155">101436</text>
 <text x="600.00" y="1602.00" font-size="13" fill="#64748b">States</text>
-<text x="35.00" y="1666.00" font-size="13" fill="#64748b">Measured 2026-12-14T19:50:21Z | commit af2eeeb4818f</text>
+<text x="35.00" y="1666.00" font-size="13" fill="#64748b">Measured 2026-12-21T10:59:18Z | commit af2eeeb4818f</text>
 </g>
 </svg>
