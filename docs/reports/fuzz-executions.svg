@@ -26,18 +26,18 @@
 <text x="600.00" y="410.00" font-size="13" fill="#64748b">Executions</text>
 <text x="35.00" y="474.00" font-size="20" fill="#1e293b">AFL++ + RPC IJON</text>
 <text x="35.00" y="505.00" font-size="13" fill="#334155">AFL++ &#x2F; capnp_framing</text>
-<rect x="600.00" y="490.00" width="255.61" height="23" fill="#0868d4"/>
-<text x="861.61" y="507.00" font-size="13" fill="#334155">812774</text>
+<rect x="600.00" y="490.00" width="277.68" height="23" fill="#0868d4"/>
+<text x="883.68" y="507.00" font-size="13" fill="#334155">1162009</text>
 <text x="35.00" y="547.00" font-size="13" fill="#334155">AFL++ &#x2F; capnp_pointers</text>
 <rect x="600.00" y="532.00" width="600.00" height="23" fill="#00ac7b"/>
-<text x="1206.00" y="549.00" font-size="13" fill="#334155">1907875</text>
+<text x="1206.00" y="549.00" font-size="13" fill="#334155">2510788</text>
 <text x="35.00" y="589.00" font-size="13" fill="#334155">AFL++ &#x2F; capnp_schema</text>
-<rect x="600.00" y="574.00" width="226.92" height="23" fill="#ef4444"/>
-<text x="832.92" y="591.00" font-size="13" fill="#334155">721549</text>
+<rect x="600.00" y="574.00" width="248.98" height="23" fill="#ef4444"/>
+<text x="854.98" y="591.00" font-size="13" fill="#334155">1041895</text>
 <text x="35.00" y="631.00" font-size="13" fill="#334155">AFL++ &#x2F; rpc_lifecycle</text>
-<rect x="600.00" y="616.00" width="23.24" height="23" fill="#e89200"/>
-<text x="629.24" y="633.00" font-size="13" fill="#334155">73911</text>
+<rect x="600.00" y="616.00" width="30.68" height="23" fill="#e89200"/>
+<text x="636.68" y="633.00" font-size="13" fill="#334155">128378</text>
 <text x="600.00" y="678.00" font-size="13" fill="#64748b">Executions</text>
-<text x="35.00" y="742.00" font-size="13" fill="#64748b">Measured 2026-12-14T19:57:57Z | commit af2eeeb4818f</text>
+<text x="35.00" y="742.00" font-size="13" fill="#64748b">Measured 2026-12-21T11:08:25Z | commit af2eeeb4818f</text>
 </g>
 </svg>

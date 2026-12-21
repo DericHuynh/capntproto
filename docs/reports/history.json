@@ -11450,6 +11450,29 @@
       "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
       "conclusion": "success",
       "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "fuzz",
+        "note": "Evidence passed.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 49378937913
+        },
+        "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
+        "status": "passed",
+        "tests": null
+      },
+      "date": "2026-12-14T19:57:57Z",
+      "run_id": 49378937913,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/49378937913"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "success",
+      "data": {
         "charts": [
           {
             "name": "fuzz-executions",
@@ -11488,19 +11511,19 @@
                 "bars": [
                   {
                     "label": "AFL++ / capnp_framing",
-                    "value": 812774
+                    "value": 1162009
                   },
                   {
                     "label": "AFL++ / capnp_pointers",
-                    "value": 1907875
+                    "value": 2510788
                   },
                   {
                     "label": "AFL++ / capnp_schema",
-                    "value": 721549
+                    "value": 1041895
                   },
                   {
                     "label": "AFL++ / rpc_lifecycle",
-                    "value": 73911
+                    "value": 128378
                   }
                 ],
                 "title": "AFL++ + RPC IJON"
@@ -11517,27 +11540,27 @@
                 "bars": [
                   {
                     "label": "libFuzzer / capnp_framing",
-                    "value": 616
+                    "value": 617
                   },
                   {
                     "label": "libFuzzer / capnp_pointers",
-                    "value": 1310
+                    "value": 1324
                   },
                   {
                     "label": "libFuzzer / capnp_schema",
-                    "value": 3419
+                    "value": 3399
                   },
                   {
                     "label": "libFuzzer / native_packet",
-                    "value": 5584
+                    "value": 5578
                   },
                   {
                     "label": "libFuzzer / native_stream",
-                    "value": 5610
+                    "value": 5612
                   },
                   {
                     "label": "libFuzzer / rpc_lifecycle",
-                    "value": 7828
+                    "value": 7761
                   }
                 ],
                 "title": "libFuzzer + ASan"
@@ -11554,11 +11577,11 @@
                   },
                   {
                     "label": "AFL++ / capnp_schema",
-                    "value": 5131
+                    "value": 5316
                   },
                   {
                     "label": "AFL++ / rpc_lifecycle",
-                    "value": 11614
+                    "value": 12313
                   }
                 ],
                 "title": "AFL++ + RPC IJON"
@@ -11649,15 +11672,15 @@
           "attempt": 1,
           "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
           "repository": "DericHuynh/capntproto",
-          "run_id": 49378937913
+          "run_id": 50787173510
         },
         "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
         "status": "passed",
         "tests": null
       },
-      "date": "2026-12-14T19:57:57Z",
-      "run_id": 49378937913,
-      "url": "https://github.com/DericHuynh/capntproto/actions/runs/49378937913"
+      "date": "2026-12-21T11:08:25Z",
+      "run_id": 50787173510,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/50787173510"
     }
   ],
   "models": [
