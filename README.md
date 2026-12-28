@@ -14,7 +14,7 @@ Generated automatically from CI evidence. Each lane keeps its own measured commi
 
 ### Cargo tests
 
-Latest Cargo run: [2026-12-21T10:38:30Z · run 50782194195 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/50782194195) · commit `af2eeeb4818f` · **failure**
+Latest Cargo run: [2026-12-28T11:34:57Z · run 52286527464 / attempt 1](https://github.com/DericHuynh/capntproto/actions/runs/52286527464) · commit `af2eeeb4818f` · **failure**
 
 ![Cargo test results](docs/reports/cargo-history.svg)
 
