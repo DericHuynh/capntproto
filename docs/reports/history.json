@@ -9185,6 +9185,29 @@
       "date": "2026-12-21T10:52:47Z",
       "run_id": 50784548950,
       "url": "https://github.com/DericHuynh/capntproto/actions/runs/50784548950"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "failure",
+      "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "coverage",
+        "note": "Lane failed or did not complete; inspect the linked CI run.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 52289170310
+        },
+        "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
+        "status": "failed",
+        "tests": null
+      },
+      "date": "2026-12-28T11:52:07Z",
+      "run_id": 52289170310,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/52289170310"
     }
   ],
   "format": 1,
