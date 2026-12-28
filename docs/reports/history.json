@@ -14209,6 +14209,38 @@
       "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
       "conclusion": "success",
       "data": {
+        "charts": [],
+        "format": 1,
+        "kind": "models",
+        "note": "Evidence passed.",
+        "origin": {
+          "attempt": 1,
+          "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+          "repository": "DericHuynh/capntproto",
+          "run_id": 50785602865
+        },
+        "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
+        "status": "passed",
+        "tests": {
+          "command_passed": true,
+          "complete": true,
+          "errors": 0,
+          "failed": 0,
+          "passed": 233,
+          "skipped": 7,
+          "suites": 88,
+          "total": 240
+        }
+      },
+      "date": "2026-12-21T10:59:18Z",
+      "run_id": 50785602865,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/50785602865"
+    },
+    {
+      "attempt": 1,
+      "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
+      "conclusion": "failure",
+      "data": {
         "charts": [
           {
             "name": "tla-outcomes",
@@ -14243,39 +14275,39 @@
                 "bars": [
                   {
                     "label": "CapnpRealtime",
-                    "value": 2278269
+                    "value": 2278171
                   },
                   {
                     "label": "RealtimeConfigBoundary",
-                    "value": 32317
+                    "value": 32146
                   },
                   {
                     "label": "RpcNativeProvisioning",
-                    "value": 139337
+                    "value": 139287
                   },
                   {
                     "label": "StructuralEquality",
-                    "value": 19612
+                    "value": 19922
                   },
                   {
                     "label": "RealtimeReceiptLifecycle",
-                    "value": 43369
+                    "value": 42993
                   },
                   {
                     "label": "DatagramReentry",
-                    "value": 14219
+                    "value": 14174
                   },
                   {
                     "label": "BulkConfigBoundary",
-                    "value": 71689
+                    "value": 71617
                   },
                   {
                     "label": "RpcFieldOwners",
-                    "value": 25851
+                    "value": 25872
                   },
                   {
                     "label": "GrantRevocation",
-                    "value": 50536
+                    "value": 50508
                   },
                   {
                     "label": "ShutdownWaiters",
@@ -14283,11 +14315,11 @@
                   },
                   {
                     "label": "RpcNativeArbitration",
-                    "value": 22906
+                    "value": 22876
                   },
                   {
                     "label": "RpcRealtimeReceiver",
-                    "value": 34922
+                    "value": 34869
                   },
                   {
                     "label": "CapnpConformance",
@@ -14295,15 +14327,15 @@
                   },
                   {
                     "label": "RouteShutdownCompletion",
-                    "value": 17650
+                    "value": 17661
                   },
                   {
                     "label": "RpcPersistenceExpiry",
-                    "value": 10947
+                    "value": 11054
                   },
                   {
                     "label": "Other models",
-                    "value": 292867
+                    "value": 293064
                   }
                 ],
                 "title": "Generated states"
@@ -14312,51 +14344,51 @@
                 "bars": [
                   {
                     "label": "CapnpRealtime",
-                    "value": 365661
+                    "value": 365614
                   },
                   {
                     "label": "RealtimeConfigBoundary",
-                    "value": 25624
+                    "value": 25453
                   },
                   {
                     "label": "RpcNativeProvisioning",
-                    "value": 25411
+                    "value": 25366
                   },
                   {
                     "label": "StructuralEquality",
-                    "value": 19612
+                    "value": 19922
                   },
                   {
                     "label": "RealtimeReceiptLifecycle",
-                    "value": 13993
+                    "value": 13704
                   },
                   {
                     "label": "DatagramReentry",
-                    "value": 12986
+                    "value": 12948
                   },
                   {
                     "label": "BulkConfigBoundary",
-                    "value": 10834
+                    "value": 10762
                   },
                   {
                     "label": "RpcFieldOwners",
-                    "value": 9928
+                    "value": 9942
                   },
                   {
                     "label": "GrantRevocation",
-                    "value": 9681
+                    "value": 9662
                   },
                   {
                     "label": "ShutdownWaiters",
-                    "value": 8052
+                    "value": 8033
                   },
                   {
                     "label": "RpcNativeArbitration",
-                    "value": 7411
+                    "value": 7396
                   },
                   {
                     "label": "RpcRealtimeReceiver",
-                    "value": 7314
+                    "value": 7282
                   },
                   {
                     "label": "CapnpConformance",
@@ -14368,11 +14400,11 @@
                   },
                   {
                     "label": "RpcPersistenceExpiry",
-                    "value": 4571
+                    "value": 4606
                   },
                   {
                     "label": "Other models",
-                    "value": 101436
+                    "value": 101383
                   }
                 ],
                 "title": "Distinct states"
@@ -14384,30 +14416,37 @@
         ],
         "format": 1,
         "kind": "models",
-        "note": "Evidence passed.",
+        "note": "Lane failed or did not complete; inspect the linked CI run.",
         "origin": {
           "attempt": 1,
           "commit": "af2eeeb4818f258511f8718c8cb64562b3f9e4ec",
           "repository": "DericHuynh/capntproto",
-          "run_id": 50785602865
+          "run_id": 52291009135
         },
         "source_id": "2c95fefb7354537b92eaac96c4121ee1058312c6b55144fbbd36bc9ab5bf7e36",
-        "status": "passed",
+        "status": "failed",
         "tests": {
-          "command_passed": true,
-          "complete": true,
+          "command_passed": false,
+          "complete": false,
           "errors": 0,
-          "failed": 0,
-          "failures": [],
-          "passed": 233,
+          "failed": 1,
+          "failures": [
+            {
+              "name": "replay_tlc_rendezvous_consent_authentication_and_retirement",
+              "output": "thread 'replay_tlc_rendezvous_consent_authentication_and_retirement' (37181) panicked at tests/native_deployment.rs:931:39:\ncalled `Result::unwrap()` on an `Err` value: Error { kind: Failed, extra: \"timed out\", metadata: None }\nstack backtrace:\n   0: __rustc::rust_begin_unwind\n             at /rustc/17fd5b8a37b6667b6cc137f3cc35f09759768a3b/library/std/src/panicking.rs:676:5\n   1: core::panicking::panic_fmt\n             at /rustc/17fd5b8a37b6667b6cc137f3cc35f09759768a3b/library/core/src/panicking.rs:80:14\n   2: core::result::unwrap_failed\n             at /rustc/17fd5b8a37b6667b6cc137f3cc35f09759768a3b/library/core/src/result.rs:1870:5\n   3: <core::result::Result<capnp::capability::Response<capntproto::native_provisioning_capnp::lease::ready_results::Owned>, capnp::Error>>::unwrap\n             at /home/runner/.rustup/toolchains/nightly-2026-08-29-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/result.rs:1232:23\n   4: native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}::{closure#0}\n             at ./tests/native_deployment.rs:931:39\n   5: <tokio::time::timeout::Timeout<native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}::{closure#0}> as core::future::future::Future>::poll\n             at /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.53.3/src/time/timeout.rs:217:42\n   6: native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}\n             at ./tests/native_deployment.rs:965:18\n   7: <tokio::task::local::RunUntil<native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}> as core::future::future::Future>::poll::{closure#0}\n             at /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.53.3/src/task/local.rs:1073:44\n   8: <tokio::task::local::LocalSet>::with::<core::task::poll::Poll<()>, <tokio::task::local::RunUntil<native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}> as core::future::future::Future>::poll::{closure#0}>::{closure#0}\n             at /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.53.3/src/task/local.rs:824:13\n   9: <std::thread::local::LocalKey<tokio::task::local::LocalData>>::try_with::<<tokio::task::local::LocalSet>::with<core::task::poll::Poll<()>, <tokio::task::local::RunUntil<native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}> as core::future::future::Future>::poll::{closure#0}>::{closure#0}, core::task::poll::Poll<()>>\n             at /home/runner/.rustup/toolchains/nightly-2026-08-29-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/thread/local.rs:463:12\n  10: <std::thread::local::LocalKey<tokio::task::local::LocalData>>::with::<<tokio::task::local::LocalSet>::with<core::task::poll::Poll<()>, <tokio::task::local::RunUntil<native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}> as core::future::future::Future>::poll::{closure#0}>::{closure#0}, core::task::poll::Poll<()>>\n             at /home/runner/.rustup/toolchains/nightly-2026-08-29-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/thread/local.rs:427:20\n  11: <tokio::task::local::LocalSet>::with::<core::task::poll::Poll<()>, <tokio::task::local::RunUntil<native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}> as core::future::future::Future>::poll::{closure#0}>\n             at /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.53.3/src/task/local.rs:822:17\n  12: <tokio::task::local::RunUntil<native_deployment::replay_tlc_rendezvous_consent_authentication_and_retirement::{closure#0}::{closure#0}> as core::future::future::Future>::poll\n             at /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.53.3/src/task/local.rs:1063:22\n  13: <tokio::task::local::LocalSet>::run_until::<native",
+              "suite": "capntproto::native_deployment",
+              "truncated": true
+            }
+          ],
+          "passed": 232,
           "skipped": 7,
           "suites": 88,
           "total": 240
         }
       },
-      "date": "2026-12-21T10:59:18Z",
-      "run_id": 50785602865,
-      "url": "https://github.com/DericHuynh/capntproto/actions/runs/50785602865"
+      "date": "2026-12-28T12:04:02Z",
+      "run_id": 52291009135,
+      "url": "https://github.com/DericHuynh/capntproto/actions/runs/52291009135"
     }
   ]
 }
